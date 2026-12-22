@@ -1,0 +1,68 @@
+name: Actualizar BORA Defensa
+
+on:
+  schedule:
+    - cron: "30 10,16 * * 1-5"  # 07:30 y 13:30 ART
+    - cron: "0 13 * * 1-5"      # 10:00 ART
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  actualizar-y-publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        if: github.event_name != 'push'
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias
+        if: github.event_name != 'push'
+        run: pip install -r requirements.txt
+
+      - name: Ejecutar scraper y generar JSON
+        if: github.event_name != 'push'
+        run: python main.py
+
+      - name: Guardar cambios en data/
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "bora-bot"
+          git config user.email "bora-bot@users.noreply.github.com"
+          git add data/
+          git diff --staged --quiet || (git commit -m "chore: actualizar edición BORA" && git push)
+
+      - name: Preparar sitio estático
+        run: |
+          rm -rf _site
+          mkdir -p _site
+          cp index.html _site/
+          cp -r data _site/
+          touch _site/.nojekyll
+
+      - name: Configurar GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Subir artefacto de Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Publicar en GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,465 @@
+{
+  "fecha": "2026-12-21",
+  "actualizado_en": "2026-12-21T22:53:17-03:00",
+  "total_escaneados": 117,
+  "avisos": [
+    {
+      "id": "primera_352082_20261221",
+      "seccion": "primera",
+      "subseccion_bora": "Legislación",
+      "organismo_emisor": "MINISTERIO DE DEFENSA",
+      "titulo": "Decreto 1496/2026 — DECTO-2026-1496-APN-PTE - Desígnase Jefe del Estado Mayor General de la Fuerza Aérea Argentina.",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352082/20261221",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "FAA",
+        "MinDef"
+      ],
+      "motivo_match": [
+        "estado mayor general de la fuerza aerea",
+        "ministerio de defensa"
+      ],
+      "tipo_acto": "Decreto",
+      "etapa": null,
+      "numero_norma": "Decreto 1496/2026",
+      "expediente": null,
+      "ubicaciones_geo": [],
+      "resumen": "",
+      "fuente_resumen": "oficial"
+    },
+    {
+      "id": "primera_352084_20261221",
+      "seccion": "primera",
+      "subseccion_bora": "Legislación",
+      "organismo_emisor": "MINISTERIO DE DEFENSA",
+      "titulo": "Decreto 1508/2026 — DECTO-2026-1508-APN-PTE - Promoción.",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352084/20261221",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "MinDef"
+      ],
+      "motivo_match": [
+        "ministerio de defensa"
+      ],
+      "tipo_acto": "Decreto",
+      "etapa": null,
+      "numero_norma": "Decreto 1508/2026",
+      "expediente": null,
+      "ubicaciones_geo": [],
+      "resumen": "",
+      "fuente_resumen": "oficial"
+    },
+    {
+      "id": "primera_352108_20261221",
+      "seccion": "primera",
+      "subseccion_bora": "Legislación",
+      "organismo_emisor": "MINISTERIO DE DEFENSA",
+      "titulo": "Resolución 919/2026 — RESOL-2026-919-APN-MD",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352108/20261221",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "MinDef"
+      ],
+      "motivo_match": [
+        "ministerio de defensa"
+      ],
+      "tipo_acto": "Resolución / Disposición",
+      "etapa": null,
+      "numero_norma": "Resolucion 919/2026",
+      "expediente": null,
+      "ubicaciones_geo": [],
+      "resumen": "",
+      "fuente_resumen": "oficial"
+    },
+    {
+      "id": "tercera_2422510_20261221",
+      "seccion": "tercera",
+      "subseccion_bora": "Contrataciones",
+      "organismo_emisor": "ARMADA ARGENTINA",
+      "titulo": "Licitación Pública 0623/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422510/20261221",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "ARA"
+      ],
+      "motivo_match": [
+        "armada argentina"
+      ],
+      "tipo_acto": "Licitación Pública",
+      "etapa": "Sin especificar",
+      "numero_norma": "Licitacion Publica 0623/2026",
+      "expediente": null,
+      "ubicaciones_geo": [],
+      "resumen": "",
+      "fuente_resumen": "oficial"
+    },
+    {
+      "id": "tercera_2422521_20261221",
+      "seccion": "tercera",
+      "subseccion_bora": "Contrataciones",
+      "organismo_emisor": "ARMADA ARGENTINA",
+      "titulo": "Licitación Pública 398/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422521/20261221",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "ARA"
+      ],
+      "motivo_match": [
+        "armada argentina"
+      ],
+      "tipo_acto": "Licitación Pública",
+      "etapa": "Sin especificar",
+      "numero_norma": "Licitacion Publica 398/2026",
+      "expediente": null,
+      "ubicaciones_geo": [],
+      "resumen": "",
+      "fuente_resumen": "oficial"
+    },
+    {
+      "id": "tercera_2422523_20261221",
+      "seccion": "tercera",
+      "subseccion_bora": "Contrataciones",
+      "organismo_emisor": "EJÉRCITO ARGENTINO",
+      "titulo": "Licitación Pública 0937/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422523/20261221",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "EA"
+      ],
+      "motivo_match": [
+        "ejercito argentino"
+      ],
+      "tipo_acto": "Licitación Pública",
+      "etapa": "Sin especificar",
+      "numero_norma": "Licitacion Publica 0937/2026",
+      "expediente": null,
+      "ubicaciones_geo": [],
+      "resumen": "",
+      "fuente_resumen": "oficial"
+    },
+    {
+      "id": "tercera_2422524_20261221",
+      "seccion": "tercera",
+      "subseccion_bora": "Contrataciones",
+      "organismo_emisor": "EJÉRCITO ARGENTINO",
+      "titulo": "Licitación Pública 0938/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422524/20261221",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "EA"
+      ],
+      "motivo_match": [
+        "ejercito argentino"
+      ],
+      "tipo_acto": "Licitación Pública",
+      "etapa": "Sin especificar",
+      "numero_norma": "Licitacion Publica 0938/2026",
+      "expediente": null,
+      "ubicaciones_geo": [],
+      "resumen": "",
+      "fuente_resumen": "oficial"
+    },
+    {
+      "id": "tercera_2422525_20261221",
+      "seccion": "tercera",
+      "subseccion_bora": "Contrataciones",
+      "organismo_emisor": "EJÉRCITO ARGENTINO",
+      "titulo": "Licitación Pública 0940/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422525/20261221",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "EA"
+      ],
+      "motivo_match": [
+        "ejercito argentino"
+      ],
+      "tipo_acto": "Licitación Pública",
+      "etapa": "Sin especificar",
+      "numero_norma": "Licitacion Publica 0940/2026",
+      "expediente": null,
+      "ubicaciones_geo": [],
+      "resumen": "",
+      "fuente_resumen": "oficial"
+    },
+    {
+      "id": "tercera_2422526_20261221",
+      "seccion": "tercera",
+      "subseccion_bora": "Contrataciones",
+      "organismo_emisor": "EJÉRCITO ARGENTINO",
+      "titulo": "Licitación Pública 0941/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422526/20261221",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "EA"
+      ],
+      "motivo_match": [
+        "ejercito argentino"
+      ],
+      "tipo_acto": "Licitación Pública",
+      "etapa": "Sin especificar",
+      "numero_norma": "Licitacion Publica 0941/2026",
+      "expediente": null,
+      "ubicaciones_geo": [],
+      "resumen": "",
+      "fuente_resumen": "oficial"
+    },
+    {
+      "id": "tercera_2422527_20261221",
+      "seccion": "tercera",
+      "subseccion_bora": "Contrataciones",
+      "organismo_emisor": "EJÉRCITO ARGENTINO",
+      "titulo": "Licitación Pública 0942/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422527/20261221",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "EA"
+      ],
+      "motivo_match": [
+        "ejercito argentino"
+      ],
+      "tipo_acto": "Licitación Pública",
+      "etapa": "Sin especificar",
+      "numero_norma": "Licitacion Publica 0942/2026",
+      "expediente": null,
+      "ubicaciones_geo": [],
+      "resumen": "",
+      "fuente_resumen": "oficial"
+    },
+    {
+      "id": "tercera_2422528_20261221",
+      "seccion": "tercera",
+      "subseccion_bora": "Contrataciones",
+      "organismo_emisor": "EJÉRCITO ARGENTINO",
+      "titulo": "Licitación Pública 0943/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422528/20261221",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "EA"
+      ],
+      "motivo_match": [
+        "ejercito argentino"
+      ],
+      "tipo_acto": "Licitación Pública",
+      "etapa": "Sin especificar",
+      "numero_norma": "Licitacion Publica 0943/2026",
+      "expediente": null,
+      "ubicaciones_geo": [],
+      "resumen": "",
+      "fuente_resumen": "oficial"
+    },
+    {
+      "id": "tercera_2422529_20261221",
+      "seccion": "tercera",
+      "subseccion_bora": "Contrataciones",
+      "organismo_emisor": "EJÉRCITO ARGENTINO",
+      "titulo": "Licitación Pública 0920/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422529/20261221",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "EA"
+      ],
+      "motivo_match": [
+        "ejercito argentino"
+      ],
+      "tipo_acto": "Licitación Pública",
+      "etapa": "Sin especificar",
+      "numero_norma": "Licitacion Publica 0920/2026",
+      "expediente": null,
+      "ubicaciones_geo": [],
+      "resumen": "",
+      "fuente_resumen": "oficial"
+    },
+    {
+      "id": "tercera_2422534_20261221",
+      "seccion": "tercera",
+      "subseccion_bora": "Contrataciones",
+      "organismo_emisor": "EJÉRCITO ARGENTINO",
+      "titulo": "Licitación Pública 0973/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422534/20261221",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "EA"
+      ],
+      "motivo_match": [
+        "ejercito argentino"
+      ],
+      "tipo_acto": "Licitación Pública",
+      "etapa": "Sin especificar",
+      "numero_norma": "Licitacion Publica 0973/2026",
+      "expediente": null,
+      "ubicaciones_geo": [],
+      "resumen": "",
+      "fuente_resumen": "oficial"
+    },
+    {
+      "id": "tercera_2422537_20261221",
+      "seccion": "tercera",
+      "subseccion_bora": "Contrataciones",
+      "organismo_emisor": "INSTITUTO DE INVESTIGACIONES CIENTÍFICAS Y TÉCNICAS PARA LA DEFENSA",
+      "titulo": "Licitación Pública 1/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422537/20261221",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "CITEDEF"
+      ],
+      "motivo_match": [
+        "investigaciones cientificas y tecnicas para la defensa"
+      ],
+      "tipo_acto": "Licitación Pública",
+      "etapa": "Sin especificar",
+      "numero_norma": "Licitacion Publica 1/2026",
+      "expediente": null,
+      "ubicaciones_geo": [],
+      "resumen": "",
+      "fuente_resumen": "oficial"
+    },
+    {
+      "id": "tercera_2422554_20261221",
+      "seccion": "tercera",
+      "subseccion_bora": "Contrataciones",
+      "organismo_emisor": "ARMADA ARGENTINA",
+      "titulo": "Licitación Pública 0620/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422554/20261221",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "ARA"
+      ],
+      "motivo_match": [
+        "armada argentina"
+      ],
+      "tipo_acto": "Licitación Pública",
+      "etapa": "Sin especificar",
+      "numero_norma": "Licitacion Publica 0620/2026",
+      "expediente": null,
+      "ubicaciones_geo": [],
+      "resumen": "",
+      "fuente_resumen": "oficial"
+    },
+    {
+      "id": "tercera_2422567_20261221",
+      "seccion": "tercera",
+      "subseccion_bora": "Contrataciones",
+      "organismo_emisor": "ARMADA ARGENTINA",
+      "titulo": "Licitación Pública 380/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422567/20261221",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "ARA"
+      ],
+      "motivo_match": [
+        "armada argentina"
+      ],
+      "tipo_acto": "Licitación Pública",
+      "etapa": "Sin especificar",
+      "numero_norma": "Licitacion Publica 380/2026",
+      "expediente": null,
+      "ubicaciones_geo": [],
+      "resumen": "",
+      "fuente_resumen": "oficial"
+    },
+    {
+      "id": "tercera_2422568_20261221",
+      "seccion": "tercera",
+      "subseccion_bora": "Contrataciones",
+      "organismo_emisor": "ARMADA ARGENTINA",
+      "titulo": "Licitación Pública 509/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422568/20261221",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "ARA"
+      ],
+      "motivo_match": [
+        "armada argentina"
+      ],
+      "tipo_acto": "Licitación Pública",
+      "etapa": "Sin especificar",
+      "numero_norma": "Licitacion Publica 509/2026",
+      "expediente": null,
+      "ubicaciones_geo": [],
+      "resumen": "",
+      "fuente_resumen": "oficial"
+    },
+    {
+      "id": "tercera_2422569_20261221",
+      "seccion": "tercera",
+      "subseccion_bora": "Contrataciones",
+      "organismo_emisor": "ARMADA ARGENTINA",
+      "titulo": "Licitación Pública 510/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422569/20261221",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "ARA"
+      ],
+      "motivo_match": [
+        "armada argentina"
+      ],
+      "tipo_acto": "Licitación Pública",
+      "etapa": "Sin especificar",
+      "numero_norma": "Licitacion Publica 510/2026",
+      "expediente": null,
+      "ubicaciones_geo": [],
+      "resumen": "",
+      "fuente_resumen": "oficial"
+    },
+    {
+      "id": "tercera_2422570_20261221",
+      "seccion": "tercera",
+      "subseccion_bora": "Contrataciones",
+      "organismo_emisor": "ARMADA ARGENTINA",
+      "titulo": "Licitación Pública 608/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422570/20261221",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "ARA"
+      ],
+      "motivo_match": [
+        "armada argentina"
+      ],
+      "tipo_acto": "Licitación Pública",
+      "etapa": "Sin especificar",
+      "numero_norma": "Licitacion Publica 608/2026",
+      "expediente": null,
+      "ubicaciones_geo": [],
+      "resumen": "",
+      "fuente_resumen": "oficial"
+    }
+  ]
+}

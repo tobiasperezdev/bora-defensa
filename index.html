@@ -1,0 +1,760 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" href="data:," />
+  <title>Monitor BORA — Defensa y Satelital</title>
+  <style>
+    :root {
+      --navy: #0e2c52;
+      --navy-dark: #091f3b;
+      --brand-box: #07221f;
+      --slate: #5c7691;
+      --slate-hover: #4b6580;
+      --slate-soft: #e6ecf2;
+      --bg: #f1f3f6;
+      --card: #ffffff;
+      --border: #d5dde5;
+      --text: #1c2633;
+      --muted: #5a6675;
+      --def-bg: #dbeafe; --def-tx: #1e40af; --def-line: #1d4ed8;
+      --sat-bg: #ede9fe; --sat-tx: #5b21b6; --sat-line: #6d28d9;
+      --dual-bg: #ccfbf1; --dual-tx: #115e59; --dual-line: #0f766e;
+      --ok-bg: #dcfce7; --ok-tx: #166534;
+      --warn-bg: #fef3c7; --warn-tx: #92400e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.4;
+    }
+    .topbar {
+      background: var(--navy);
+      color: #fff;
+      border-bottom: 4px solid var(--navy-dark);
+    }
+    .topbar-inner {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 0 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 70px;
+    }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .brand-badge {
+      background: var(--brand-box);
+      padding: 12px 18px;
+      font-weight: 700;
+      font-size: 0.98rem;
+      line-height: 1.25;
+      letter-spacing: 0.01em;
+      border-left: 3px solid #6fa3c7;
+    }
+    .brand-sub { font-size: 0.85rem; color: #d6e2ef; }
+    .unofficial-tag {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 5px 10px;
+      border: 1px solid rgba(255,255,255,0.35);
+      border-radius: 4px;
+      color: #e2ebf5;
+    }
+    .layout {
+      max-width: 1320px;
+      margin: 22px auto 48px;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: 230px minmax(0, 1fr) 265px;
+      gap: 22px;
+      align-items: start;
+    }
+    .sidebar-left h2 {
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--navy);
+      margin: 0 0 12px;
+      font-weight: 700;
+    }
+    .sec-btn {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-align: left;
+      background: #e5e9ee;
+      border: 1px solid #cfd7e0;
+      border-radius: 4px;
+      padding: 12px;
+      margin-bottom: 12px;
+      cursor: pointer;
+      color: #3a4756;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .sec-btn:hover { background: #dae1e8; }
+    .sec-btn.active {
+      background: var(--slate);
+      border-color: var(--slate-hover);
+      color: #fff;
+    }
+    .sec-num {
+      font-size: 2.6rem;
+      font-weight: 800;
+      line-height: 0.9;
+      opacity: 0.35;
+      min-width: 28px;
+      text-align: center;
+    }
+    .sec-btn.active .sec-num { opacity: 0.9; }
+    .sec-info strong { display: block; font-size: 0.9rem; line-height: 1.2; margin-bottom: 3px; }
+    .sec-info span { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.05em; opacity: 0.85; }
+    .demo-banner {
+      background: var(--warn-bg);
+      color: var(--warn-tx);
+      border: 1px solid #f5d07a;
+      border-left: 4px solid #d97706;
+      padding: 10px 14px;
+      border-radius: 4px;
+      font-size: 0.86rem;
+      margin-bottom: 14px;
+      display: none;
+    }
+    .section-head { border-bottom: 2px solid var(--slate); padding-bottom: 8px; margin-bottom: 14px; }
+    .section-head h1 { margin: 0; font-size: 1.65rem; color: var(--slate); font-weight: 700; }
+    .section-head p { margin: 2px 0 0; color: var(--muted); font-size: 0.95rem; }
+    .filters-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 12px;
+      margin-bottom: 16px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      gap: 8px;
+    }
+    select, input[type="search"] {
+      width: 100%;
+      padding: 7px 9px;
+      border: 1px solid #c3cdd8;
+      border-radius: 4px;
+      background: #fff;
+      color: var(--text);
+      font-size: 0.84rem;
+    }
+    select:focus, input[type="search"]:focus {
+      outline: 2px solid rgba(14, 44, 82, 0.25);
+      border-color: var(--navy);
+    }
+    .rubro-group {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      overflow: hidden;
+      margin-bottom: 18px;
+    }
+    .rubro-header {
+      background: var(--slate);
+      color: #fff;
+      padding: 9px 14px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .rubro-count {
+      background: rgba(255,255,255,0.2);
+      padding: 1px 8px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+    }
+    .aviso-row {
+      padding: 14px 16px;
+      border-top: 1px solid #e6ebf0;
+      border-left: 4px solid var(--def-line);
+    }
+    .aviso-row:first-of-type { border-top: none; }
+    .aviso-row.satelital { border-left-color: var(--sat-line); }
+    .aviso-row.dual { border-left-color: var(--dual-line); }
+    .org { font-size: 0.84rem; font-weight: 800; color: var(--navy); text-transform: uppercase; letter-spacing: 0.02em; }
+    .aviso-row h3 { margin: 4px 0 6px; font-size: 1rem; font-weight: 600; color: #111827; }
+    .aviso-row h3 a { color: inherit; text-decoration: none; }
+    .aviso-row h3 a:hover { color: var(--navy); text-decoration: underline; }
+    .resumen { margin: 0 0 8px; font-size: 0.88rem; color: #374151; }
+    .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+    .badge {
+      font-size: 0.73rem;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 3px;
+      background: var(--slate-soft);
+      color: #334155;
+    }
+    .badge.defensa { background: var(--def-bg); color: var(--def-tx); }
+    .badge.satelital { background: var(--sat-bg); color: var(--sat-tx); }
+    .badge.dual { background: var(--dual-bg); color: var(--dual-tx); }
+    .badge.directo { background: var(--ok-bg); color: var(--ok-tx); }
+    .badge.posible { background: var(--warn-bg); color: var(--warn-tx); }
+    .aviso-footer {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.79rem;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+    .links { display: flex; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 3px;
+      background: var(--navy);
+      color: #fff;
+    }
+    .btn:hover { background: var(--navy-dark); }
+    .btn.sec { background: #fff; color: var(--navy); border: 1px solid var(--navy); }
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 15px;
+      margin-bottom: 14px;
+    }
+    .panel h2 {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--navy);
+      margin: 0 0 10px;
+      border-bottom: 1px solid #e6ebf0;
+      padding-bottom: 6px;
+    }
+    .meta-line { font-size: 0.8rem; color: var(--muted); margin-top: 8px; line-height: 1.5; }
+    .stat-row { display: flex; justify-content: space-between; font-size: 0.84rem; padding: 4px 0; border-bottom: 1px dotted #e2e8f0; }
+    .stat-row:last-child { border-bottom: none; }
+    .empty {
+      background: var(--card);
+      border: 1px dashed #b9c5d1;
+      border-radius: 4px;
+      padding: 28px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .disclaimer { font-size: 0.76rem; color: var(--muted); line-height: 1.45; margin: 0; }
+    @media (max-width: 1024px) {
+      .layout { grid-template-columns: 200px minmax(0, 1fr); }
+      .sidebar-right { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+      .sidebar-right .panel { margin-bottom: 0; }
+    }
+    @media (max-width: 720px) { .layout { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-badge">Monitor BORA<br />Defensa y Satelital</div>
+        <div class="brand-sub">Seguimiento diario de FF. AA., organismos de Defensa y desarrollo espacial</div>
+      </div>
+      <div class="unofficial-tag">Herramienta de consulta — No oficial</div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar-left">
+      <h2>Secciones</h2>
+      <button class="sec-btn active" data-sec="primera">
+        <div class="sec-num">1</div>
+        <div class="sec-info">
+          <strong>Legislación y Avisos Oficiales</strong>
+          <span>Sección (<span id="cnt-primera">0</span>)</span>
+        </div>
+      </button>
+      <button class="sec-btn" data-sec="tercera">
+        <div class="sec-num">3</div>
+        <div class="sec-info">
+          <strong>Contrataciones</strong>
+          <span>Sección (<span id="cnt-tercera">0</span>)</span>
+        </div>
+      </button>
+    </aside>
+
+    <main>
+      <div class="demo-banner" id="demoBanner">
+        Estás viendo <strong>datos de prueba (modo --demo)</strong>. Los enlaces llevan a la página general del BORA. Para cargar las publicaciones reales, corré <code>python main.py</code> sin <code>--demo</code>.
+      </div>
+
+      <div class="section-head">
+        <h1 id="secTitle">Legislación y Avisos Oficiales</h1>
+        <p id="secSub">Primera sección</p>
+      </div>
+
+      <div class="filters-box">
+        <select id="filtroDominio" aria-label="Ámbito"></select>
+        <select id="filtroRubro" aria-label="Rubro / Subsección"><option value="">Rubros: Todos</option></select>
+        <select id="filtroTipo" aria-label="Tipo de acto"><option value="">Tipos: Todos</option></select>
+        <select id="filtroTag" aria-label="Fuerza u organismo"><option value="">Fuerzas / org.: Todas</option></select>
+        <select id="filtroUbicacion" aria-label="Ubicación"><option value="">Ubicación: Todas</option></select>
+        <select id="filtroVinculo" aria-label="Nivel de vínculo"></select>
+      </div>
+
+      <section id="lista"></section>
+    </main>
+
+    <aside class="sidebar-right">
+      <div class="panel">
+        <h2>Edición</h2>
+        <select id="fechaSelect" aria-label="Seleccionar fecha"></select>
+        <div class="meta-line" id="meta">Cargando edición...</div>
+      </div>
+
+      <div class="panel">
+        <h2>Buscar en avisos</h2>
+        <input id="q" type="search" placeholder="Buscar palabra, exp. o lugar..." />
+      </div>
+
+      <div class="panel">
+        <h2>Resumen de la edición</h2>
+        <div id="stats"></div>
+      </div>
+
+      <div class="panel">
+        <p class="disclaimer">
+          Vista de referencia armada a partir del Boletín Oficial de la República Argentina. No reemplaza la lectura del texto oficial enlazado en cada tarjeta.
+        </p>
+      </div>
+    </aside>
+  </div>
+
+  <script>
+    const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    const normSimple = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    const safeUrl = (u) => {
+      try { const p = new URL(u); return p.protocol === 'https:' || p.protocol === 'http:' ? p.href : '#'; }
+      catch { return '#'; }
+    };
+    const formatearFechaHora = (iso) => {
+      const m = String(iso || '').match(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}:\d{2})/);
+      return m ? `${m[3]}/${m[2]}/${m[1]} ${m[4]} ART` : (iso || '-');
+    };
+    const DOMINIO_LABEL = {
+      defensa: 'Defensa / Militar',
+      satelital: 'Espacial / Satelital',
+      dual: 'Dual (Defensa + Satelital)',
+    };
+    const SECCION_META = {
+      primera: { titulo: 'Legislación y Avisos Oficiales', sub: 'Primera sección' },
+      tercera: { titulo: 'Contrataciones', sub: 'Tercera sección' },
+    };
+
+    const RUBROS_CATALOGO = {
+      primera: [
+        {
+          label: 'Normativa y actos oficiales',
+          items: [
+            { id: 'p_decretos', label: 'Decretos', rx: /\bdecretos?\b/, priority: 1 },
+            { id: 'p_da', label: 'Decisiones Administrativas', rx: /\bdecision(?:es)? administrativa/, priority: 1 },
+            { id: 'p_leyes', label: 'Leyes', rx: /\bleyes?\b|\bley\b/, priority: 1 },
+            { id: 'p_res_sint', label: 'Resoluciones Sintetizadas', rx: /\bresolucion(?:es)? sintetizada/, priority: 2 },
+            { id: 'p_res', label: 'Resoluciones', rx: /\bresolucion(?:es)?\b/, priority: 1 },
+            { id: 'p_disp', label: 'Disposiciones', rx: /\bdisposicion(?:es)?\b/, priority: 1 },
+            { id: 'p_avisos', label: 'Avisos Oficiales', rx: /\bavisos? oficiales?\b/, priority: 1 },
+          ],
+        },
+      ],
+      tercera: [
+        {
+          label: 'Suministros',
+          items: [
+            { id: 't_sum_efectos', label: 'Suministros — Efectos varios', rx: /efectos varios/, priority: 1 },
+            { id: 't_sum_elec', label: 'Suministros — Electricidad y ferretería eléctrica', rx: /electricidad|ferreteria/, priority: 1 },
+            { id: 't_sum_datos', label: 'Suministros — Eq. proc. automático de datos, soft. y apoyo', rx: /proc\.?\s*automatico|automatico de datos|\bsoft\.?\b|eq\.?\s*apoyo/, priority: 2 },
+            { id: 't_sum_med', label: 'Suministros — Medicina, odontología y veterinaria', rx: /medicina|odontologia|veterinaria/, priority: 1 },
+            { id: 't_sum_inc', label: 'Suministros — Incendio, rescate y seguridad', rx: /incendio|rescate/, priority: 2 },
+            { id: 't_sum_herr', label: 'Suministros — Herramientas varias', rx: /herramientas/, priority: 1 },
+            { id: 't_sum_alim', label: 'Suministros — Productos alimenticios', rx: /alimenticio|\balimentos\b/, priority: 1 },
+            { id: 't_sum_ferr', label: 'Suministros — Eq. ferroviarios, repuestos y suministros', rx: /ferroviario/, priority: 1 },
+          ],
+        },
+        {
+          label: 'Obras',
+          items: [
+            { id: 't_obras_arq', label: 'Obras — Arquitectura', rx: /arquitectura/, priority: 1 },
+            { id: 't_obras_civ', label: 'Obras — Civiles', rx: /obras?\s*[-–]?\s*civiles|\bciviles\b/, priority: 1 },
+          ],
+        },
+        {
+          label: 'Servicios',
+          items: [
+            { id: 't_srv_limp', label: 'Servicios — Limpieza', rx: /limpieza/, priority: 1 },
+            { id: 't_srv_seg', label: 'Servicios — Seguridad, vigilancia e investigación', rx: /vigilancia|investigacion|seguridad y vigilancia/, priority: 1 },
+            { id: 't_srv_plag', label: 'Servicios — Control de plagas', rx: /plagas/, priority: 1 },
+            { id: 't_srv_tec', label: 'Servicios — Técnicos y profesionales', rx: /tecnicos? y profesionales|\btecnicos?\b|\bprofesionales\b/, priority: 1 },
+            { id: 't_srv_div', label: 'Servicios — Diversos', rx: /servicios?\s*[-–]?\s*diversos/, priority: 1 },
+          ],
+        },
+        {
+          label: 'Ventas, ofrecimientos y arrendamientos',
+          items: [
+            { id: 't_venta', label: 'Venta, ofrecimiento y arrendamiento del Estado (y varios)', rx: /venta.*ofrecimiento|arrendamiento|ofrecimiento del estado|subasta/, priority: 3 },
+          ],
+        },
+        {
+          label: 'Evaluación y adjudicaciones',
+          items: [
+            { id: 't_dictamen', label: 'Dictamen de evaluación', rx: /dictamen/, priority: 3 },
+            { id: 't_adj', label: 'Preadjudicaciones y adjudicaciones', rx: /preadjudicaci|adjudicaci/, priority: 3 },
+          ],
+        },
+      ],
+    };
+
+    const RUBRO_MATCHERS = {
+      primera: RUBROS_CATALOGO.primera.flatMap(g => g.items).sort((a, b) => b.priority - a.priority),
+      tercera: RUBROS_CATALOGO.tercera.flatMap(g => g.items).sort((a, b) => b.priority - a.priority),
+    };
+
+    const RUBRO_LABEL = Object.fromEntries(
+      [...RUBRO_MATCHERS.primera, ...RUBRO_MATCHERS.tercera].map(it => [it.id, it.label])
+    );
+
+    const getRubroKey = (raw, seccion) => {
+      const txt = String(raw || '').trim();
+      if (!txt) return '';
+      const n = normSimple(txt);
+      const match = (RUBRO_MATCHERS[seccion] || []).find(it => it.rx.test(n));
+      return match ? match.id : `raw:${txt}`;
+    };
+
+    const TIPOS_CATALOGO = {
+      primera: [
+        'Decreto',
+        'Decisión Administrativa',
+        'Ley',
+        'Resolución / Disposición',
+        'Resolución Sintetizada',
+        'Aviso Oficial',
+      ],
+      tercera: [
+        'Licitación Pública',
+        'Licitación Privada',
+        'Contratación Directa',
+        'Concurso Público',
+        'Concurso Privado',
+        'Dictamen de Evaluación',
+        'Venta / Ofrecimiento',
+        'Contratación / Otro',
+      ],
+    };
+
+    const TAG_GROUPS = [
+      {
+        label: 'Conducción y Fuerzas Armadas',
+        items: [
+          ['MinDef', 'Ministerio de Defensa (MinDef)'],
+          ['EMCO', 'Estado Mayor Conjunto (EMCO)'],
+          ['EA', 'Ejército Argentino (EA)'],
+          ['ARA', 'Armada Argentina (ARA)'],
+          ['FAA', 'Fuerza Aérea Argentina (FAA)'],
+          ['Ciberdefensa', 'Ciberdefensa / Cmdo. Conjunto'],
+          ['COCOANTAR', 'Cmdo. Conj. Antártico (COCOANTAR)'],
+        ],
+      },
+      {
+        label: 'Instituciones y organismos de Defensa',
+        items: [
+          ['CITEDEF', 'CITEDEF'],
+          ['SHN', 'Servicio de Hidrografía Naval (SHN)'],
+          ['IGN', 'Instituto Geográfico Nacional (IGN)'],
+          ['SMN', 'Servicio Meteorológico Nacional (SMN)'],
+          ['UNDEF / FADENA', 'UNDEF / FADENA'],
+          ['IOSFA', 'IOSFA'],
+          ['IAF', 'Inst. de Ayuda Financiera (IAF)'],
+          ['COVIARA', 'COVIARA'],
+          ['Sastrería Militar', 'Sastrería Militar'],
+          ['Antártida', 'Campaña / Bases Antárticas'],
+        ],
+      },
+      {
+        label: 'Industria y tecnología (Defensa / Dual)',
+        items: [
+          ['FM', 'Fabricaciones Militares (FM)'],
+          ['FAdeA', 'FAdeA'],
+          ['TANDANOR', 'TANDANOR / CINAR'],
+          ['INVAP', 'INVAP'],
+        ],
+      },
+      {
+        label: 'Espacial y Satelital',
+        items: [
+          ['CONAE', 'CONAE'],
+          ['VENG', 'VENG'],
+          ['CEATSA', 'CEATSA'],
+          ['ARSAT', 'ARSAT (Satelital)'],
+          ['Satélites Arg.', 'Programas Satelitales (SAOCOM, SABIA-Mar, etc.)'],
+          ['Infra. Espacial', 'Infraestructura Espacial / Lanzadores'],
+          ['ENACOM (Sat.)', 'ENACOM (Espectro / Satelital)'],
+          ['Satelital (otros)', 'Otros temas satelitales / orbitales'],
+        ],
+      },
+      {
+        label: 'Menciones generales',
+        items: [
+          ['Defensa (general)', 'Defensa / Militar (mención general)'],
+        ],
+      },
+    ];
+
+    const TAG_LABEL = Object.fromEntries(TAG_GROUPS.flatMap(g => g.items));
+
+    let dataActual = { avisos: [] };
+    let seccionActiva = 'primera';
+    const el = (id) => document.getElementById(id);
+
+    const contar = (lista) => {
+      const m = new Map();
+      for (const x of lista) m.set(x, (m.get(x) || 0) + 1);
+      return m;
+    };
+
+    async function cargarEdicion(archivo) {
+      try {
+        const resp = await fetch(`./data/${archivo}`, { cache: 'no-store' });
+        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+        dataActual = await resp.json();
+      } catch {
+        dataActual = { avisos: [] };
+        el('meta').textContent = 'Sin datos cargados todavía en data/.';
+        el('lista').innerHTML = `<div class="empty">No se encontró <code>data/${esc(archivo)}</code>. Ejecutá <code>python main.py</code> para generar la edición.</div>`;
+        el('stats').innerHTML = '';
+        return;
+      }
+
+      const avisos = dataActual.avisos || [];
+      el('meta').innerHTML = `Fecha: <strong>${esc(dataActual.fecha || '-')}</strong><br>Escaneados: <strong>${esc(dataActual.total_escaneados ?? '-')}</strong><br>Actualizado: ${esc(formatearFechaHora(dataActual.actualizado_en))}`;
+      el('cnt-primera').textContent = avisos.filter(a => a.seccion === 'primera').length;
+      el('cnt-tercera').textContent = avisos.filter(a => a.seccion === 'tercera').length;
+
+      const esDemo = avisos.some(a => /^(primera|tercera)_90000\d_/.test(a.id || ''));
+      el('demoBanner').style.display = esDemo ? 'block' : 'none';
+
+      renderStats(avisos);
+      poblarFiltros();
+      render();
+    }
+
+    function renderStats(avisos) {
+      const nDef = avisos.filter(a => a.dominio === 'defensa').length;
+      const nSat = avisos.filter(a => a.dominio === 'satelital').length;
+      const nDual = avisos.filter(a => a.dominio === 'dual').length;
+      el('stats').innerHTML = `
+        <div class="stat-row"><span>Total filtrados</span><strong>${avisos.length}</strong></div>
+        <div class="stat-row"><span>Defensa / Militar</span><strong>${nDef}</strong></div>
+        <div class="stat-row"><span>Espacial / Satelital</span><strong>${nSat}</strong></div>
+        <div class="stat-row"><span>Dual (ambos)</span><strong>${nDual}</strong></div>
+      `;
+    }
+
+    function poblarFiltros() {
+      const delTab = (dataActual.avisos || []).filter(a => a.seccion === seccionActiva);
+
+      const cDom = contar(delTab.map(a => a.dominio).filter(Boolean));
+      el('filtroDominio').innerHTML = [
+        `<option value="">Ámbito: Todos (${delTab.length})</option>`,
+        `<option value="defensa">Defensa / Militar (${cDom.get('defensa') || 0})</option>`,
+        `<option value="satelital">Espacial / Satelital (${cDom.get('satelital') || 0})</option>`,
+        `<option value="dual">Dual (ambos) (${cDom.get('dual') || 0})</option>`,
+      ].join('');
+
+      const cRubros = contar(delTab.map(a => getRubroKey(a.subseccion_bora, seccionActiva)).filter(Boolean));
+      let rubroHtml = `<option value="">Rubros: Todos (${cRubros.size} con avisos)</option>`;
+      for (const grupo of (RUBROS_CATALOGO[seccionActiva] || [])) {
+        rubroHtml += `<optgroup label="${esc(grupo.label)}">` +
+          grupo.items.map(it => `<option value="${esc(it.id)}">${esc(it.label)} (${cRubros.get(it.id) || 0})</option>`).join('') +
+          `</optgroup>`;
+      }
+      const rubrosExtra = [...cRubros.keys()].filter(k => k.startsWith('raw:')).sort();
+      if (rubrosExtra.length) {
+        rubroHtml += `<optgroup label="Otros rubros publicados en esta edición">` +
+          rubrosExtra.map(k => `<option value="${esc(k)}">${esc(k.slice(4))} (${cRubros.get(k)})</option>`).join('') +
+          `</optgroup>`;
+      }
+      el('filtroRubro').innerHTML = rubroHtml;
+
+      const cTipos = contar(delTab.map(a => a.tipo_acto).filter(Boolean));
+      const tiposBase = TIPOS_CATALOGO[seccionActiva] || [];
+      const tiposExtra = [...cTipos.keys()].filter(t => !tiposBase.includes(t)).sort();
+      const todosTipos = [...tiposBase, ...tiposExtra];
+      el('filtroTipo').innerHTML =
+        `<option value="">Tipos: Todos (${delTab.length})</option>` +
+        todosTipos.map(t => `<option value="${esc(t)}">${esc(t)} (${cTipos.get(t) || 0})</option>`).join('');
+
+      const cTags = contar(delTab.flatMap(a => a.etiquetas || []));
+      const conocidos = new Set(Object.keys(TAG_LABEL));
+      let tagHtml = `<option value="">Fuerzas / org.: Todas</option>`;
+      for (const grupo of TAG_GROUPS) {
+        tagHtml += `<optgroup label="${esc(grupo.label)}">` +
+          grupo.items.map(([key, label]) => `<option value="${esc(key)}">${esc(label)} (${cTags.get(key) || 0})</option>`).join('') +
+          `</optgroup>`;
+      }
+      const extras = [...cTags.keys()].filter(t => !conocidos.has(t)).sort();
+      if (extras.length) {
+        tagHtml += `<optgroup label="Otros detectados">` +
+          extras.map(key => `<option value="${esc(key)}">${esc(key)} (${cTags.get(key)})</option>`).join('') +
+          `</optgroup>`;
+      }
+      el('filtroTag').innerHTML = tagHtml;
+
+      const cUbis = contar(delTab.flatMap(a => a.ubicaciones_geo || []));
+      const ubis = [...cUbis.keys()].sort();
+      el('filtroUbicacion').innerHTML =
+        `<option value="">Ubicación: Todas</option>` +
+        ubis.map(u => `<option value="${esc(u)}">${esc(u)} (${cUbis.get(u)})</option>`).join('');
+
+      const cVinc = contar(delTab.map(a => a.vinculo).filter(Boolean));
+      el('filtroVinculo').innerHTML = [
+        `<option value="">Vínculo: Todos (${delTab.length})</option>`,
+        `<option value="directo">Solo vínculo directo (${cVinc.get('directo') || 0})</option>`,
+        `<option value="posible">Solo vínculo posible (${cVinc.get('posible') || 0})</option>`,
+      ].join('');
+    }
+
+    function render() {
+      const q = el('q').value.trim().toLowerCase();
+      const dominio = el('filtroDominio').value;
+      const rubro = el('filtroRubro').value;
+      const tipo = el('filtroTipo').value;
+      const tag = el('filtroTag').value;
+      const ubicacion = el('filtroUbicacion').value;
+      const vinculo = el('filtroVinculo').value;
+
+      const items = (dataActual.avisos || []).filter(a => {
+        if (a.seccion !== seccionActiva) return false;
+        if (dominio && a.dominio !== dominio) return false;
+        if (rubro && getRubroKey(a.subseccion_bora, seccionActiva) !== rubro) return false;
+        if (tipo && a.tipo_acto !== tipo) return false;
+        if (tag && !(a.etiquetas || []).includes(tag)) return false;
+        if (ubicacion && !(a.ubicaciones_geo || []).includes(ubicacion)) return false;
+        if (vinculo && a.vinculo !== vinculo) return false;
+        if (q) {
+          const labels = (a.etiquetas || []).map(t => `${t} ${TAG_LABEL[t] || ''}`).join(' ');
+          const blob = `${a.subseccion_bora} ${a.organismo_emisor} ${a.titulo} ${a.resumen} ${a.numero_norma} ${a.expediente} ${labels} ${(a.ubicaciones_geo || []).join(' ')} ${(a.motivo_match || []).join(' ')}`.toLowerCase();
+          if (!blob.includes(q)) return false;
+        }
+        return true;
+      });
+
+      if (!items.length) {
+        const refTag = tag ? ` de <strong>${esc(TAG_LABEL[tag] || tag)}</strong>` : '';
+        const refRubro = rubro ? ` en <strong>${esc(rubro.startsWith('raw:') ? rubro.slice(4) : (RUBRO_LABEL[rubro] || rubro))}</strong>` : '';
+        el('lista').innerHTML = `<div class="empty">No hay avisos${refTag}${refRubro} que coincidan con estos filtros en ${esc(SECCION_META[seccionActiva].titulo)} para la edición <strong>${esc(dataActual.fecha || '-')}</strong>.</div>`;
+        return;
+      }
+
+      const grupos = new Map();
+      for (const a of items) {
+        const key = a.subseccion_bora || SECCION_META[seccionActiva].titulo;
+        if (!grupos.has(key)) grupos.set(key, []);
+        grupos.get(key).push(a);
+      }
+
+      el('lista').innerHTML = [...grupos.entries()].map(([nombreRubro, lista]) => {
+        const filas = lista.map(a => {
+          const dom = ['defensa', 'satelital', 'dual'].includes(a.dominio) ? a.dominio : 'defensa';
+          const url = safeUrl(a.url_oficial);
+          const badgeVinc = a.vinculo === 'directo'
+            ? `<span class="badge directo">Directo</span>`
+            : `<span class="badge posible">Posible</span>`;
+          const etapa = a.etapa && a.etapa !== 'Sin especificar' ? `<span class="badge">${esc(a.etapa)}</span>` : '';
+          const tags = (a.etiquetas || []).map(t => `<span class="badge" title="${esc(TAG_LABEL[t] || t)}">${esc(t)}</span>`).join('');
+          const ubis = (a.ubicaciones_geo || []).length ? `📍 ${esc(a.ubicaciones_geo.join(' · '))}` : '';
+          const mostrarNorma = a.numero_norma && !normSimple(a.titulo).includes(normSimple(a.numero_norma));
+          const meta = [mostrarNorma ? a.numero_norma : null, a.expediente, ubis].filter(Boolean).map(esc).join(' · ');
+          const motivo = (a.motivo_match || []).length ? `Coincidencia: ${esc(a.motivo_match.join(', '))}` : '';
+          const pdfBtn = a.url_anexo_pdf ? `<a class="btn sec" target="_blank" rel="noopener" href="${esc(safeUrl(a.url_anexo_pdf))}">Anexo PDF</a>` : '';
+
+          return `
+            <article class="aviso-row ${dom}">
+              <div class="org">${esc(a.organismo_emisor || 'ORGANISMO NO ESPECIFICADO')}</div>
+              <h3><a target="_blank" rel="noopener" href="${esc(url)}">${esc(a.titulo)}</a></h3>
+              <div class="badges">
+                <span class="badge ${dom}">${esc(DOMINIO_LABEL[dom])}</span>
+                <span class="badge">${esc(a.tipo_acto)}</span>
+                ${etapa}
+                ${badgeVinc}
+                ${tags}
+              </div>
+              ${a.resumen ? `<p class="resumen">${esc(a.resumen)}</p>` : ''}
+              <div class="aviso-footer">
+                <span>${[meta, motivo].filter(Boolean).join(' · ') || 'Abrí el documento para ver el detalle completo'}</span>
+                <div class="links">
+                  ${pdfBtn}
+                  <a class="btn" target="_blank" rel="noopener" href="${esc(url)}">Abrir aviso en BORA ↗</a>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join('');
+
+        return `
+          <div class="rubro-group">
+            <div class="rubro-header">
+              <span>${esc(nombreRubro)}</span>
+              <span class="rubro-count">${lista.length}</span>
+            </div>
+            ${filas}
+          </div>
+        `;
+      }).join('');
+    }
+
+    document.querySelectorAll('.sec-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.sec-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        seccionActiva = btn.dataset.sec;
+        el('secTitle').textContent = SECCION_META[seccionActiva].titulo;
+        el('secSub').textContent = SECCION_META[seccionActiva].sub;
+        poblarFiltros();
+        render();
+      });
+    });
+
+    el('q').addEventListener('input', render);
+    ['filtroDominio', 'filtroRubro', 'filtroTipo', 'filtroTag', 'filtroUbicacion', 'filtroVinculo']
+      .forEach(id => el(id).addEventListener('change', render));
+    el('fechaSelect').addEventListener('change', (e) => cargarEdicion(e.target.value));
+
+    (async function init() {
+      try {
+        const rf = await fetch('./data/fechas.json', { cache: 'no-store' });
+        if (!rf.ok) throw new Error('sin índice');
+        const fechas = await rf.json();
+        el('fechaSelect').innerHTML = fechas.map(f => `<option value="${esc(f)}.json">${esc(f)}</option>`).join('');
+        await cargarEdicion(`${fechas[0]}.json`);
+      } catch {
+        el('fechaSelect').innerHTML = `<option value="ultimo.json">Última edición</option>`;
+        await cargarEdicion('ultimo.json');
+      }
+    })();
+  </script>
+</body>
+</html>
