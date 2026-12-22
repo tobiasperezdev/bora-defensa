@@ -2,8 +2,11 @@ name: Actualizar BORA Defensa
 
 on:
   schedule:
-    - cron: "30 10,16 * * 1-5"  # 07:30 y 13:30 ART
-    - cron: "0 13 * * 1-5"      # 10:00 ART
+    - cron: "25,50 3 * * 1-5"     # 00:25 y 00:50 ART
+    - cron: "30 4 * * 1-5"        # 01:30 ART
+    - cron: "15,45 10,11 * * 1-5" # 07:15, 07:45, 08:15 y 08:45 ART
+    - cron: "15 12,13 * * 1-5"    # 09:15 y 10:15 ART
+    - cron: "30 16 * * 1-5"       # 13:30 ART
   workflow_dispatch:
   push:
     branches: [main]
