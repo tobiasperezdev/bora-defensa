@@ -1,15 +1,15 @@
 {
-  "fecha": "2026-12-22",
-  "actualizado_en": "2026-12-22T14:10:52-03:00",
-  "total_escaneados": 102,
+  "fecha": "2026-12-23",
+  "actualizado_en": "2026-12-23T07:32:27-03:00",
+  "total_escaneados": 112,
   "avisos": [
     {
-      "id": "primera_352169_20261222",
+      "id": "primera_352258_20261223",
       "seccion": "primera",
       "subseccion_bora": "RESOLUCIONES",
       "organismo_emisor": "MINISTERIO DE DEFENSA",
-      "titulo": "Resolución 921/2026 — RESOL-2026-921-APN-MD",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352169/20261222",
+      "titulo": "Resolución 939/2026 — RESOL-2026-939-APN-MD",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352258/20261223",
       "url_anexo_pdf": null,
       "dominio": "defensa",
       "vinculo": "directo",
@@ -24,73 +24,21 @@
       ],
       "tipo_acto": "Resolución / Disposición",
       "etapa": null,
-      "numero_norma": "Resolucion 921/2026",
-      "expediente": "EX-2026-95926429-APN-DAFA#ARA",
+      "numero_norma": "Resolucion 939/2026",
+      "expediente": "EX-2026-97890263-APN-DAFA#ARA",
       "ubicaciones_geo": [
         "Tierra del Fuego / Ushuaia"
       ],
-      "resumen": "ARTÍCULO 1°.- Apruébase lo actuado en la Licitación Pública Nacional N° 38-0493-LPU26 -de Etapa Única Nacional-, propiciada por la ARMADA ARGENTINA por intermedio de la DIRECCIÓN GENERAL DEL MATERIAL DE LA ARMADA, cuyo objeto es la ejecución de la obra “Construcción del Muelle…",
+      "resumen": "ARTÍCULO 1°.- Apruébase lo actuado en la Licitación Pública Nacional N° 38-0502-LPU26 -de Etapa Única Nacional-, propiciada por la ARMADA ARGENTINA por intermedio de la DIRECCIÓN GENERAL DEL MATERIAL DE LA ARMADA, cuyo objeto es la ejecución de la obra “Construcción de Galpones…",
       "fuente_resumen": "oficial"
     },
     {
-      "id": "primera_352171_20261222",
-      "seccion": "primera",
-      "subseccion_bora": "RESOLUCIONES",
-      "organismo_emisor": "MINISTERIO DE DEFENSA",
-      "titulo": "Resolución 936/2026 — RESOL-2026-936-APN-MD",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352171/20261222",
-      "url_anexo_pdf": null,
-      "dominio": "defensa",
-      "vinculo": "directo",
-      "etiquetas": [
-        "MinDef",
-        "SMN"
-      ],
-      "motivo_match": [
-        "#SMN",
-        "ministerio de defensa",
-        "servicio meteorologico nacional"
-      ],
-      "tipo_acto": "Resolución / Disposición",
-      "etapa": null,
-      "numero_norma": "Resolucion 936/2026",
-      "expediente": "EX-2026-62189287-APN-DRRHH#SMN",
-      "ubicaciones_geo": [],
-      "resumen": "ARTÍCULO 1°.- Dase por asignadas con carácter transitorio, a partir del 2 de mayo de 2026 y por el plazo establecido en el artículo 21 del SISTEMA NACIONAL DE EMPLEO PÚBLICO (SINEP), las funciones de Directora de Central de Monitoreo del Clima dependiente de la DIRECCIÓN…",
-      "fuente_resumen": "oficial"
-    },
-    {
-      "id": "tercera_2422635_20261222",
-      "seccion": "tercera",
-      "subseccion_bora": "SUMINISTROS - EFECTOS VARIOS",
-      "organismo_emisor": "ARMADA ARGENTINA",
-      "titulo": "Licitación Pública 0623/2026",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422635/20261222",
-      "url_anexo_pdf": null,
-      "dominio": "defensa",
-      "vinculo": "directo",
-      "etiquetas": [
-        "ARA"
-      ],
-      "motivo_match": [
-        "COFM",
-        "armada argentina"
-      ],
-      "tipo_acto": "Licitación Pública",
-      "etapa": "Llamado",
-      "numero_norma": "Licitacion Publica 0623/2026",
-      "expediente": "EX-2026-117977197-APN-COFM#ARA",
-      "ubicaciones_geo": [],
-      "resumen": "Comando de la Flota de Mar — ADQUISICIÓN DE ENFRIADORES DE AGUA MEKO 360 PARA UNIDADES DEPENDIENTES DEL COFM.",
-      "fuente_resumen": "oficial"
-    },
-    {
-      "id": "tercera_2422636_20261222",
+      "id": "tercera_2422742_20261223",
       "seccion": "tercera",
       "subseccion_bora": "SUMINISTROS - EFECTOS VARIOS",
       "organismo_emisor": "ARMADA ARGENTINA",
       "titulo": "Licitación Pública 0637/2026",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422636/20261222",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422742/20261223",
       "url_anexo_pdf": null,
       "dominio": "defensa",
       "vinculo": "directo",
@@ -110,12 +58,12 @@
       "fuente_resumen": "oficial"
     },
     {
-      "id": "tercera_2422643_20261222",
+      "id": "tercera_2422751_20261223",
       "seccion": "tercera",
       "subseccion_bora": "SUMINISTROS - PRODUCTOS ALIMENTICIOS",
       "organismo_emisor": "EJÉRCITO ARGENTINO",
-      "titulo": "Licitación Pública 0937/2026",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422643/20261222",
+      "titulo": "Licitación Pública 0844/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422751/20261223",
       "url_anexo_pdf": null,
       "dominio": "defensa",
       "vinculo": "directo",
@@ -128,19 +76,19 @@
       ],
       "tipo_acto": "Licitación Pública",
       "etapa": "Llamado",
-      "numero_norma": "Licitacion Publica 0937/2026",
-      "expediente": "EX-2026-115124953-APN-CBMIII#EA",
+      "numero_norma": "Licitacion Publica 0844/2026",
+      "expediente": "EX-2026-106379490-APN-HMC#EA",
       "ubicaciones_geo": [],
-      "resumen": "Comando de Brigada de Monte III — ADQUIRIR PRODUCTOS CÁRNICOS PARA LAS UUDD CDO BR MTE III (PERIODO 01 FEB 27 AL 31 MAY 27)",
+      "resumen": "Hospital Militar Central 601 — ADQUISICIÓN DE VÍVERES FRESCOS, LÁCTEOS Y QUESOS PARA EL H GRAL 601 - HMC",
       "fuente_resumen": "oficial"
     },
     {
-      "id": "tercera_2422644_20261222",
+      "id": "tercera_2422752_20261223",
       "seccion": "tercera",
       "subseccion_bora": "SUMINISTROS - PRODUCTOS ALIMENTICIOS",
       "organismo_emisor": "EJÉRCITO ARGENTINO",
-      "titulo": "Licitación Pública 0938/2026",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422644/20261222",
+      "titulo": "Licitación Pública 0880/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422752/20261223",
       "url_anexo_pdf": null,
       "dominio": "defensa",
       "vinculo": "directo",
@@ -153,143 +101,46 @@
       ],
       "tipo_acto": "Licitación Pública",
       "etapa": "Llamado",
-      "numero_norma": "Licitacion Publica 0938/2026",
-      "expediente": "EX-2026-115131768-APN-CBMIII#EA",
+      "numero_norma": "Licitacion Publica 0880/2026",
+      "expediente": "EX-2026-108761394-APN-CBBII#EA",
       "ubicaciones_geo": [],
-      "resumen": "Comando de Brigada de Monte III — ADQUIRIR PRODUCTOS AVÍCOLAS PARA LAS UUDD DEL CDO BR MTE III (PERIODO 01 FEB 27 AL 31 MAY 27)",
+      "resumen": "Comando Brigada Blindada II — ADQUISICIÓN DE PRODUCTOS CÁRNICOS VACUNOS PARA LA GUC Y UU AGREGADAS - PERÍODO 120 DÍAS.",
       "fuente_resumen": "oficial"
     },
     {
-      "id": "tercera_2422645_20261222",
+      "id": "tercera_2422753_20261223",
       "seccion": "tercera",
       "subseccion_bora": "SUMINISTROS - PRODUCTOS ALIMENTICIOS",
-      "organismo_emisor": "EJÉRCITO ARGENTINO",
-      "titulo": "Licitación Pública 0940/2026",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422645/20261222",
+      "organismo_emisor": "ARMADA ARGENTINA",
+      "titulo": "Licitación Pública 630/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422753/20261223",
       "url_anexo_pdf": null,
       "dominio": "defensa",
       "vinculo": "directo",
       "etiquetas": [
-        "EA"
+        "ARA"
       ],
       "motivo_match": [
-        "#EA",
-        "ejercito argentino"
-      ],
-      "tipo_acto": "Licitación Pública",
-      "etapa": "Llamado",
-      "numero_norma": "Licitacion Publica 0940/2026",
-      "expediente": "EX-2026-115148162-APN-CBMIII#EA",
-      "ubicaciones_geo": [],
-      "resumen": "Comando de Brigada de Monte III — ADQUIRIR VÍVERES FRESCOS PARA LAS UUDD DEL CDO BR MTE III (PERIODO 01 FEB 27 AL 31 MAY 27)",
-      "fuente_resumen": "oficial"
-    },
-    {
-      "id": "tercera_2422646_20261222",
-      "seccion": "tercera",
-      "subseccion_bora": "SUMINISTROS - PRODUCTOS ALIMENTICIOS",
-      "organismo_emisor": "EJÉRCITO ARGENTINO",
-      "titulo": "Licitación Pública 0941/2026",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422646/20261222",
-      "url_anexo_pdf": null,
-      "dominio": "defensa",
-      "vinculo": "directo",
-      "etiquetas": [
-        "EA"
-      ],
-      "motivo_match": [
-        "#EA",
-        "ejercito argentino"
-      ],
-      "tipo_acto": "Licitación Pública",
-      "etapa": "Llamado",
-      "numero_norma": "Licitacion Publica 0941/2026",
-      "expediente": "EX-2026-115160005-APN-CBMIII#EA",
-      "ubicaciones_geo": [],
-      "resumen": "Comando de Brigada de Monte III — ADQUIRIR FRUTAS, VERDURAS Y HORTALIZAS PARA LAS UUDD DEL CDO BR MTE III (PERIODO 01FEB27 AL 31MAR27)",
-      "fuente_resumen": "oficial"
-    },
-    {
-      "id": "tercera_2422647_20261222",
-      "seccion": "tercera",
-      "subseccion_bora": "SUMINISTROS - PRODUCTOS ALIMENTICIOS",
-      "organismo_emisor": "EJÉRCITO ARGENTINO",
-      "titulo": "Licitación Pública 0942/2026",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422647/20261222",
-      "url_anexo_pdf": null,
-      "dominio": "defensa",
-      "vinculo": "directo",
-      "etiquetas": [
-        "EA"
-      ],
-      "motivo_match": [
-        "#EA",
-        "ejercito argentino"
-      ],
-      "tipo_acto": "Licitación Pública",
-      "etapa": "Llamado",
-      "numero_norma": "Licitacion Publica 0942/2026",
-      "expediente": "EX-2026-115234795-APN-CBMIII#EA",
-      "ubicaciones_geo": [],
-      "resumen": "Comando de Brigada de Monte III — ADQUIRIR PRODUCTOS PANIFICADOS PARA LAS UUDD CDO BR MTE III (PERIODO 01 FEB 27 AL 31 MAY 27)",
-      "fuente_resumen": "oficial"
-    },
-    {
-      "id": "tercera_2422648_20261222",
-      "seccion": "tercera",
-      "subseccion_bora": "SUMINISTROS - PRODUCTOS ALIMENTICIOS",
-      "organismo_emisor": "EJÉRCITO ARGENTINO",
-      "titulo": "Licitación Pública 0943/2026",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422648/20261222",
-      "url_anexo_pdf": null,
-      "dominio": "defensa",
-      "vinculo": "directo",
-      "etiquetas": [
-        "EA"
-      ],
-      "motivo_match": [
-        "#EA",
-        "ejercito argentino"
-      ],
-      "tipo_acto": "Licitación Pública",
-      "etapa": "Llamado",
-      "numero_norma": "Licitacion Publica 0943/2026",
-      "expediente": "EX-2026-115238360-APN-CBMIII#EA",
-      "ubicaciones_geo": [],
-      "resumen": "Comando de Brigada de Monte III — ADQUIRIR VÍVERES SECOS PARA LAS UUDD DEL CDO BR MTE III (PERIODO 01 FEB 27 AL 31 MAY 27)",
-      "fuente_resumen": "oficial"
-    },
-    {
-      "id": "tercera_2422654_20261222",
-      "seccion": "tercera",
-      "subseccion_bora": "SERVICIOS - LIMPIEZA",
-      "organismo_emisor": "INSTITUTO DE INVESTIGACIONES CIENTÍFICAS Y TÉCNICAS PARA LA DEFENSA",
-      "titulo": "Licitación Pública 1/2026",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422654/20261222",
-      "url_anexo_pdf": null,
-      "dominio": "defensa",
-      "vinculo": "directo",
-      "etiquetas": [
-        "CITEDEF"
-      ],
-      "motivo_match": [
-        "investigaciones cientificas y tecnicas para la defensa"
+        "#ARA",
+        "armada argentina"
       ],
       "tipo_acto": "Licitación Pública",
       "etapa": "Prórroga / Circular",
-      "numero_norma": "Licitacion Publica 1/2026",
-      "expediente": "EX-2026-96717869-APN-CITEDEF#MD",
-      "ubicaciones_geo": [],
-      "resumen": "Departamento de Compras y Contrataciones - CITEDEF — Servicio de Limpieza Texto de la Circular: UOC: 36 - Departamento de Compras y Contrataciones - CITEDEF Ejercicio: 2026 Clase: Única Nacional Modalidad: Sin modalidad Expediente N°: EX-2026-96717869- -APN-CITEDEF#MD Tipo de…",
+      "numero_norma": "Licitacion Publica 630/2026",
+      "expediente": "EX-2026-119475070-APN-DIT#ARA",
+      "ubicaciones_geo": [
+        "Tierra del Fuego / Ushuaia"
+      ],
+      "resumen": "INTENDENCIA NAVAL USHUAIA — ADQUISICION FIAMBRES Y LACTEOS 1° TRIM.PARA LOS DESTINOS CON ASIENTO EN LA INTENDENCIA NAVAL USHUAIA Texto de la Circular: MODIFICACIONES EN EL ANEXO III- ESPECIFICACIONES TÉCNICAS.",
       "fuente_resumen": "oficial"
     },
     {
-      "id": "tercera_2422661_20261222",
+      "id": "tercera_2422764_20261223",
       "seccion": "tercera",
       "subseccion_bora": "SERVICIOS - SERVICIOS DIVERSOS",
       "organismo_emisor": "EJÉRCITO ARGENTINO",
       "titulo": "Licitación Pública 0953/2026",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422661/20261222",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422764/20261223",
       "url_anexo_pdf": null,
       "dominio": "defensa",
       "vinculo": "directo",
@@ -311,139 +162,82 @@
       "fuente_resumen": "oficial"
     },
     {
-      "id": "tercera_2422666_20261222",
+      "id": "tercera_2422765_20261223",
       "seccion": "tercera",
       "subseccion_bora": "SERVICIOS - SERVICIOS DIVERSOS",
+      "organismo_emisor": "EJÉRCITO ARGENTINO",
+      "titulo": "Licitación Pública 0964/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422765/20261223",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "EA"
+      ],
+      "motivo_match": [
+        "#EA",
+        "ejercito argentino"
+      ],
+      "tipo_acto": "Licitación Pública",
+      "etapa": "Llamado",
+      "numero_norma": "Licitacion Publica 0964/2026",
+      "expediente": "EX-2026-118790841-APN-HMCM#EA",
+      "ubicaciones_geo": [
+        "Campo de Mayo"
+      ],
+      "resumen": "Hospital General 602 Campo de Mayo — CONTRATACION DEL SERVICIO DE ALQUILER DE EQUIPOS DE FOTOCOPIADO, IMPRESIÓN Y SCANNER -HMCM.",
+      "fuente_resumen": "oficial"
+    },
+    {
+      "id": "tercera_2422777_20261223",
+      "seccion": "tercera",
+      "subseccion_bora": "SERVICIOS - TRANSPORTE, ALMACENAMIENTO Y SERVICIOS AL AUTOMOTOR",
       "organismo_emisor": "COMISIÓN NACIONAL DE ACTIVIDADES ESPACIALES",
-      "titulo": "Licitación Pública 15/2026",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422666/20261222",
+      "titulo": "Licitación Pública 6/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422777/20261223",
       "url_anexo_pdf": null,
       "dominio": "satelital",
       "vinculo": "directo",
       "etiquetas": [
         "CONAE",
-        "Infra. Espacial",
-        "Satélites Arg."
+        "Infra. Espacial"
       ],
       "motivo_match": [
         "#CONAE",
         "actividades espaciales",
-        "comision nacional de actividades espaciales",
-        "sabia-mar"
+        "comision nacional de actividades espaciales"
       ],
       "tipo_acto": "Licitación Pública",
       "etapa": "Prórroga / Circular",
-      "numero_norma": "Licitacion Publica 15/2026",
-      "expediente": "EX-2026-113027334-APN-GAYRRHH#CONAE",
+      "numero_norma": "Licitacion Publica 6/2026",
+      "expediente": "EX-2026-92167026-APN-GAYRRHH#CONAE",
       "ubicaciones_geo": [],
-      "resumen": "Subgerencia de Compras y Contrataciones — Seguro Integral del Satélite SABIA-Mar y bienes asociados Texto de la Circular: Por medio de la presente Circular Se prorroga el Acto de Apertura de Ofertas correspondiente al presente procedimiento de contratación. El mismo, establecido…",
+      "resumen": "Subgerencia de Compras y Contrataciones — Servicio de transporte para el personal que desarrolla sus actividades en el CETT Texto de la Circular: Referencia: Licitación Pública 15-0006-LPU26 CIRCULAR Nº 2 (Modificatoria) Por medio de la presente Circular se prorroga el Acto de…",
       "fuente_resumen": "oficial"
     },
     {
-      "id": "tercera_2422675_20261222",
+      "id": "tercera_2422794_20261223",
       "seccion": "tercera",
-      "subseccion_bora": "SERVICIOS - SERVICIOS TECNICOS Y PROFESIONALES",
-      "organismo_emisor": "ARMADA ARGENTINA",
-      "titulo": "Licitación Pública 0620/2026",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422675/20261222",
+      "subseccion_bora": "DICTAMEN DE EVALUACION - DICTAMEN DE EVALUACION",
+      "organismo_emisor": "EJÉRCITO ARGENTINO",
+      "titulo": "Licitación Pública 0831/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422794/20261223",
       "url_anexo_pdf": null,
       "dominio": "defensa",
       "vinculo": "directo",
       "etiquetas": [
-        "ARA"
+        "EA"
       ],
       "motivo_match": [
-        "#ARA",
-        "armada argentina"
+        "#EA",
+        "ejercito argentino"
       ],
       "tipo_acto": "Licitación Pública",
-      "etapa": "Llamado",
-      "numero_norma": "Licitacion Publica 0620/2026",
-      "expediente": "EX-2026-116028361-APN-DSA#ARA",
-      "ubicaciones_geo": [
-        "Puerto Belgrano"
-      ],
-      "resumen": "Hospital Naval Puerto Belgrano — PROVISION DE PRACTICAS MEDICAS EN CONSULTORIOS EXTERNOS",
-      "fuente_resumen": "oficial"
-    },
-    {
-      "id": "tercera_2422684_20261222",
-      "seccion": "tercera",
-      "subseccion_bora": "ADJUDICACIONES - ADJUDICACIONES",
-      "organismo_emisor": "ARMADA ARGENTINA",
-      "titulo": "Licitación Pública 380/2026",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422684/20261222",
-      "url_anexo_pdf": null,
-      "dominio": "defensa",
-      "vinculo": "directo",
-      "etiquetas": [
-        "ARA"
-      ],
-      "motivo_match": [
-        "#ARA",
-        "armada argentina"
-      ],
-      "tipo_acto": "Licitación Pública",
-      "etapa": "Adjudicación",
-      "numero_norma": "Licitacion Publica 380/2026",
-      "expediente": "EX-2026-82407813-APN-DIT#ARA",
-      "ubicaciones_geo": [
-        "Buenos Aires"
-      ],
-      "resumen": "INTENDENCIA NAVAL MAR DEL PLATA — La presente adquisición tiene por objeto asegurar el abastecimiento regular, oportuno y continuo de productos frescos de frutas y verduras (acopio JEAB) destinados a la Intendencia Naval Mar del Plata, para su posterior aprovisionamiento a las…",
-      "fuente_resumen": "oficial"
-    },
-    {
-      "id": "tercera_2422685_20261222",
-      "seccion": "tercera",
-      "subseccion_bora": "ADJUDICACIONES - ADJUDICACIONES",
-      "organismo_emisor": "ARMADA ARGENTINA",
-      "titulo": "Licitación Pública 608/2026",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422685/20261222",
-      "url_anexo_pdf": null,
-      "dominio": "defensa",
-      "vinculo": "directo",
-      "etiquetas": [
-        "ARA"
-      ],
-      "motivo_match": [
-        "#ARA",
-        "armada argentina"
-      ],
-      "tipo_acto": "Licitación Pública",
-      "etapa": "Adjudicación",
-      "numero_norma": "Licitacion Publica 608/2026",
-      "expediente": "EX-2026-112112503-APN-DIT#ARA",
-      "ubicaciones_geo": [
-        "Buenos Aires"
-      ],
-      "resumen": "INTENDENCIA NAVAL MAR DEL PLATA — CONCESIÓN ONEROSA DEL SERVICIO DE CANTINA DE PLAYA DE LA BASE NAVAL MAR DEL PLATA.",
-      "fuente_resumen": "oficial"
-    },
-    {
-      "id": "tercera_2422662_20261222",
-      "seccion": "tercera",
-      "subseccion_bora": "SERVICIOS - SERVICIOS DIVERSOS",
-      "organismo_emisor": "INSTITUTO DE OBRA SOCIAL DE LAS FUERZAS ARMADAS",
-      "titulo": "Concurso Público 01/2026",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422662/20261222",
-      "url_anexo_pdf": null,
-      "dominio": "defensa",
-      "vinculo": "directo",
-      "etiquetas": [
-        "IOSFA"
-      ],
-      "motivo_match": [
-        "instituto de obra social de las fuerzas armadas"
-      ],
-      "tipo_acto": "Concurso Público",
-      "etapa": "Prórroga / Circular",
-      "numero_norma": "Concurso Publico 01/2026",
-      "expediente": "EX-2026-94439193-APN-SC#IOSFA",
-      "ubicaciones_geo": [
-        "CABA"
-      ],
-      "resumen": "CIRCULAR N° 1 MODIFICATORIA: (IF-2026-121746844-APN-P#IOSFA) PROCEDIMIENTO DE SELECCIÓN: Tipo: Concurso Publico N°: 01 Ejercicio: 2026 Clase: De Etapa Única Nacional. Modalidad: Sin Modalidad Expediente N°: EX-2026-94439193- -APN-SC#IOSFA. Rubro Comercial: Servicio de…",
+      "etapa": "Dictamen de Evaluación",
+      "numero_norma": "Licitacion Publica 0831/2026",
+      "expediente": "EX-2026-106105140-APN-DET#EA",
+      "ubicaciones_geo": [],
+      "resumen": "Comando de la 3ra División de Ejército — ADQUISICION DE PRODUCTOS CARNICOS -PERIODO FEB-MAR-ABR-MAY 2027-BATALLON DE COMUNICACIONES 181 Texto del Dictamen de Evaluación: 1. MARCO NORMATIVO Y PROCEDIMIENTO: Teniendo en cuenta el marco normativo vigente y en observancia del…",
       "fuente_resumen": "oficial"
     }
   ]
