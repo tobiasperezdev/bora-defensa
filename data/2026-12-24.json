@@ -1,0 +1,134 @@
+{
+  "fecha": "2026-12-24",
+  "actualizado_en": "2026-12-24T07:44:04-03:00",
+  "total_escaneados": 59,
+  "avisos": [
+    {
+      "id": "tercera_2422830_20261224",
+      "seccion": "tercera",
+      "subseccion_bora": "SUMINISTROS - PRODUCTOS ALIMENTICIOS",
+      "organismo_emisor": "EJÉRCITO ARGENTINO",
+      "titulo": "Licitación Pública 0844/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422830/20261224",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "EA"
+      ],
+      "motivo_match": [
+        "#EA",
+        "ejercito argentino"
+      ],
+      "tipo_acto": "Licitación Pública",
+      "etapa": "Llamado",
+      "numero_norma": "Licitacion Publica 0844/2026",
+      "expediente": "EX-2026-106379490-APN-HMC#EA",
+      "ubicaciones_geo": [],
+      "resumen": "Hospital Militar Central 601 — ADQUISICIÓN DE VÍVERES FRESCOS, LÁCTEOS Y QUESOS PARA EL H GRAL 601 - HMC",
+      "fuente_resumen": "oficial"
+    },
+    {
+      "id": "tercera_2422831_20261224",
+      "seccion": "tercera",
+      "subseccion_bora": "SUMINISTROS - PRODUCTOS ALIMENTICIOS",
+      "organismo_emisor": "EJÉRCITO ARGENTINO",
+      "titulo": "Licitación Pública 0880/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422831/20261224",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "EA"
+      ],
+      "motivo_match": [
+        "#EA",
+        "ejercito argentino"
+      ],
+      "tipo_acto": "Licitación Pública",
+      "etapa": "Llamado",
+      "numero_norma": "Licitacion Publica 0880/2026",
+      "expediente": "EX-2026-108761394-APN-CBBII#EA",
+      "ubicaciones_geo": [],
+      "resumen": "Comando Brigada Blindada II — ADQUISICIÓN DE PRODUCTOS CÁRNICOS VACUNOS PARA LA GUC Y UU AGREGADAS - PERÍODO 120 DÍAS.",
+      "fuente_resumen": "oficial"
+    },
+    {
+      "id": "tercera_2422837_20261224",
+      "seccion": "tercera",
+      "subseccion_bora": "SERVICIOS - SERVICIOS DIVERSOS",
+      "organismo_emisor": "EJÉRCITO ARGENTINO",
+      "titulo": "Licitación Pública 0948/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422837/20261224",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "EA"
+      ],
+      "motivo_match": [
+        "#EA",
+        "ejercito argentino"
+      ],
+      "tipo_acto": "Licitación Pública",
+      "etapa": "Llamado",
+      "numero_norma": "Licitacion Publica 0948/2026",
+      "expediente": "EX-2026-115802391-APN-CBMXII#EA",
+      "ubicaciones_geo": [],
+      "resumen": "Comando de Brigada de Monte XII — ADQUIRIR UN SERVICIO DE INSPECCIÓN Y MANTENIMIENTO DE ASCENSORES PARA AL CDO BR MTE XII.-",
+      "fuente_resumen": "oficial"
+    },
+    {
+      "id": "tercera_2422838_20261224",
+      "seccion": "tercera",
+      "subseccion_bora": "SERVICIOS - SERVICIOS DIVERSOS",
+      "organismo_emisor": "EJÉRCITO ARGENTINO",
+      "titulo": "Licitación Pública 0964/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422838/20261224",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "EA"
+      ],
+      "motivo_match": [
+        "#EA",
+        "ejercito argentino"
+      ],
+      "tipo_acto": "Licitación Pública",
+      "etapa": "Llamado",
+      "numero_norma": "Licitacion Publica 0964/2026",
+      "expediente": "EX-2026-118790841-APN-HMCM#EA",
+      "ubicaciones_geo": [
+        "Campo de Mayo"
+      ],
+      "resumen": "Hospital General 602 Campo de Mayo — CONTRATACION DEL SERVICIO DE ALQUILER DE EQUIPOS DE FOTOCOPIADO, IMPRESIÓN Y SCANNER -HMCM.",
+      "fuente_resumen": "oficial"
+    },
+    {
+      "id": "tercera_2422854_20261224",
+      "seccion": "tercera",
+      "subseccion_bora": "DICTAMEN DE EVALUACION - DICTAMEN DE EVALUACION",
+      "organismo_emisor": "EJÉRCITO ARGENTINO",
+      "titulo": "Licitación Pública 0831/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422854/20261224",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "EA"
+      ],
+      "motivo_match": [
+        "#EA",
+        "ejercito argentino"
+      ],
+      "tipo_acto": "Licitación Pública",
+      "etapa": "Dictamen de Evaluación",
+      "numero_norma": "Licitacion Publica 0831/2026",
+      "expediente": "EX-2026-106105140-APN-DET#EA",
+      "ubicaciones_geo": [],
+      "resumen": "Comando de la 3ra División de Ejército — ADQUISICION DE PRODUCTOS CARNICOS -PERIODO FEB-MAR-ABR-MAY 2027-BATALLON DE COMUNICACIONES 181 Texto del Dictamen de Evaluación: 1. MARCO NORMATIVO Y PROCEDIMIENTO: Teniendo en cuenta el marco normativo vigente y en observancia del…",
+      "fuente_resumen": "oficial"
+    }
+  ]
+}

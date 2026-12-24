@@ -1,69 +1,15 @@
 {
-  "fecha": "2026-12-23",
-  "actualizado_en": "2026-12-23T18:28:07-03:00",
-  "total_escaneados": 112,
+  "fecha": "2026-12-24",
+  "actualizado_en": "2026-12-24T07:44:04-03:00",
+  "total_escaneados": 59,
   "avisos": [
     {
-      "id": "primera_352258_20261223",
-      "seccion": "primera",
-      "subseccion_bora": "RESOLUCIONES",
-      "organismo_emisor": "MINISTERIO DE DEFENSA",
-      "titulo": "Resolución 939/2026 — RESOL-2026-939-APN-MD",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352258/20261223",
-      "url_anexo_pdf": null,
-      "dominio": "defensa",
-      "vinculo": "directo",
-      "etiquetas": [
-        "ARA",
-        "MinDef"
-      ],
-      "motivo_match": [
-        "#ARA",
-        "armada argentina",
-        "ministerio de defensa"
-      ],
-      "tipo_acto": "Resolución / Disposición",
-      "etapa": null,
-      "numero_norma": "Resolucion 939/2026",
-      "expediente": "EX-2026-97890263-APN-DAFA#ARA",
-      "ubicaciones_geo": [
-        "Tierra del Fuego / Ushuaia"
-      ],
-      "resumen": "ARTÍCULO 1°.- Apruébase lo actuado en la Licitación Pública Nacional N° 38-0502-LPU26 -de Etapa Única Nacional-, propiciada por la ARMADA ARGENTINA por intermedio de la DIRECCIÓN GENERAL DEL MATERIAL DE LA ARMADA, cuyo objeto es la ejecución de la obra “Construcción de Galpones…",
-      "fuente_resumen": "oficial"
-    },
-    {
-      "id": "tercera_2422742_20261223",
-      "seccion": "tercera",
-      "subseccion_bora": "SUMINISTROS - EFECTOS VARIOS",
-      "organismo_emisor": "ARMADA ARGENTINA",
-      "titulo": "Licitación Pública 0637/2026",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422742/20261223",
-      "url_anexo_pdf": null,
-      "dominio": "defensa",
-      "vinculo": "directo",
-      "etiquetas": [
-        "ARA"
-      ],
-      "motivo_match": [
-        "#ARA",
-        "armada argentina"
-      ],
-      "tipo_acto": "Licitación Pública",
-      "etapa": "Llamado",
-      "numero_norma": "Licitacion Publica 0637/2026",
-      "expediente": "EX-2026-122130427-APN-COIM#ARA",
-      "ubicaciones_geo": [],
-      "resumen": "Agrupación Servicios de Cuartel — adquisición de equipos radioeléctricos de comunicación para modernización del BIM2",
-      "fuente_resumen": "oficial"
-    },
-    {
-      "id": "tercera_2422751_20261223",
+      "id": "tercera_2422830_20261224",
       "seccion": "tercera",
       "subseccion_bora": "SUMINISTROS - PRODUCTOS ALIMENTICIOS",
       "organismo_emisor": "EJÉRCITO ARGENTINO",
       "titulo": "Licitación Pública 0844/2026",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422751/20261223",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422830/20261224",
       "url_anexo_pdf": null,
       "dominio": "defensa",
       "vinculo": "directo",
@@ -83,12 +29,12 @@
       "fuente_resumen": "oficial"
     },
     {
-      "id": "tercera_2422752_20261223",
+      "id": "tercera_2422831_20261224",
       "seccion": "tercera",
       "subseccion_bora": "SUMINISTROS - PRODUCTOS ALIMENTICIOS",
       "organismo_emisor": "EJÉRCITO ARGENTINO",
       "titulo": "Licitación Pública 0880/2026",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422752/20261223",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422831/20261224",
       "url_anexo_pdf": null,
       "dominio": "defensa",
       "vinculo": "directo",
@@ -108,39 +54,12 @@
       "fuente_resumen": "oficial"
     },
     {
-      "id": "tercera_2422753_20261223",
-      "seccion": "tercera",
-      "subseccion_bora": "SUMINISTROS - PRODUCTOS ALIMENTICIOS",
-      "organismo_emisor": "ARMADA ARGENTINA",
-      "titulo": "Licitación Pública 630/2026",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422753/20261223",
-      "url_anexo_pdf": null,
-      "dominio": "defensa",
-      "vinculo": "directo",
-      "etiquetas": [
-        "ARA"
-      ],
-      "motivo_match": [
-        "#ARA",
-        "armada argentina"
-      ],
-      "tipo_acto": "Licitación Pública",
-      "etapa": "Prórroga / Circular",
-      "numero_norma": "Licitacion Publica 630/2026",
-      "expediente": "EX-2026-119475070-APN-DIT#ARA",
-      "ubicaciones_geo": [
-        "Tierra del Fuego / Ushuaia"
-      ],
-      "resumen": "INTENDENCIA NAVAL USHUAIA — ADQUISICION FIAMBRES Y LACTEOS 1° TRIM.PARA LOS DESTINOS CON ASIENTO EN LA INTENDENCIA NAVAL USHUAIA Texto de la Circular: MODIFICACIONES EN EL ANEXO III- ESPECIFICACIONES TÉCNICAS.",
-      "fuente_resumen": "oficial"
-    },
-    {
-      "id": "tercera_2422764_20261223",
+      "id": "tercera_2422837_20261224",
       "seccion": "tercera",
       "subseccion_bora": "SERVICIOS - SERVICIOS DIVERSOS",
       "organismo_emisor": "EJÉRCITO ARGENTINO",
-      "titulo": "Licitación Pública 0953/2026",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422764/20261223",
+      "titulo": "Licitación Pública 0948/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422837/20261224",
       "url_anexo_pdf": null,
       "dominio": "defensa",
       "vinculo": "directo",
@@ -153,21 +72,19 @@
       ],
       "tipo_acto": "Licitación Pública",
       "etapa": "Llamado",
-      "numero_norma": "Licitacion Publica 0953/2026",
-      "expediente": "EX-2026-116799605-APN-HMRC#EA",
-      "ubicaciones_geo": [
-        "Córdoba"
-      ],
-      "resumen": "Hospital Militar Regional Córdoba — SERVICIO DE RECOLECCIÓN DE RESIDUOS URBANOS CON DESOBSTRUCCIÓN Y DESAGOTE DE CAMARAS",
+      "numero_norma": "Licitacion Publica 0948/2026",
+      "expediente": "EX-2026-115802391-APN-CBMXII#EA",
+      "ubicaciones_geo": [],
+      "resumen": "Comando de Brigada de Monte XII — ADQUIRIR UN SERVICIO DE INSPECCIÓN Y MANTENIMIENTO DE ASCENSORES PARA AL CDO BR MTE XII.-",
       "fuente_resumen": "oficial"
     },
     {
-      "id": "tercera_2422765_20261223",
+      "id": "tercera_2422838_20261224",
       "seccion": "tercera",
       "subseccion_bora": "SERVICIOS - SERVICIOS DIVERSOS",
       "organismo_emisor": "EJÉRCITO ARGENTINO",
       "titulo": "Licitación Pública 0964/2026",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422765/20261223",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422838/20261224",
       "url_anexo_pdf": null,
       "dominio": "defensa",
       "vinculo": "directo",
@@ -189,39 +106,12 @@
       "fuente_resumen": "oficial"
     },
     {
-      "id": "tercera_2422777_20261223",
-      "seccion": "tercera",
-      "subseccion_bora": "SERVICIOS - TRANSPORTE, ALMACENAMIENTO Y SERVICIOS AL AUTOMOTOR",
-      "organismo_emisor": "COMISIÓN NACIONAL DE ACTIVIDADES ESPACIALES",
-      "titulo": "Licitación Pública 6/2026",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422777/20261223",
-      "url_anexo_pdf": null,
-      "dominio": "satelital",
-      "vinculo": "directo",
-      "etiquetas": [
-        "CONAE",
-        "Infra. Espacial"
-      ],
-      "motivo_match": [
-        "#CONAE",
-        "actividades espaciales",
-        "comision nacional de actividades espaciales"
-      ],
-      "tipo_acto": "Licitación Pública",
-      "etapa": "Prórroga / Circular",
-      "numero_norma": "Licitacion Publica 6/2026",
-      "expediente": "EX-2026-92167026-APN-GAYRRHH#CONAE",
-      "ubicaciones_geo": [],
-      "resumen": "Subgerencia de Compras y Contrataciones — Servicio de transporte para el personal que desarrolla sus actividades en el CETT Texto de la Circular: Referencia: Licitación Pública 15-0006-LPU26 CIRCULAR Nº 2 (Modificatoria) Por medio de la presente Circular se prorroga el Acto de…",
-      "fuente_resumen": "oficial"
-    },
-    {
-      "id": "tercera_2422794_20261223",
+      "id": "tercera_2422854_20261224",
       "seccion": "tercera",
       "subseccion_bora": "DICTAMEN DE EVALUACION - DICTAMEN DE EVALUACION",
       "organismo_emisor": "EJÉRCITO ARGENTINO",
       "titulo": "Licitación Pública 0831/2026",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422794/20261223",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422854/20261224",
       "url_anexo_pdf": null,
       "dominio": "defensa",
       "vinculo": "directo",
