@@ -1,0 +1,87 @@
+{
+  "fecha": "2026-12-28",
+  "actualizado_en": "2026-12-28T08:58:37-03:00",
+  "total_escaneados": 66,
+  "avisos": [
+    {
+      "id": "primera_352382_20261228",
+      "seccion": "primera",
+      "subseccion_bora": "RESOLUCIONES",
+      "organismo_emisor": "MINISTERIO DE DEFENSA",
+      "titulo": "Resolución 960/2026 — RESOL-2026-960-APN-MD",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352382/20261228",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "ARA",
+        "EA",
+        "FAA",
+        "MinDef"
+      ],
+      "motivo_match": [
+        "armada argentina",
+        "ejercito argentino",
+        "fuerza aerea argentina",
+        "ministerio de defensa"
+      ],
+      "tipo_acto": "Resolución / Disposición",
+      "etapa": null,
+      "numero_norma": "Resolucion 960/2026",
+      "expediente": "EX-2026-102954949-APN-SECEYAM#MD",
+      "ubicaciones_geo": [],
+      "resumen": "ARTÍCULO 1°.- Determínanse los requisitos funcionales, técnicos y operacionales, las organizaciones, funciones y perfiles de personal del EJÉRCITO ARGENTINO para la percepción del “Suplemento por Alta Especialización Operacional” y del “Suplemento por Operación y Sostenimiento…",
+      "fuente_resumen": "oficial"
+    },
+    {
+      "id": "tercera_2422873_20261228",
+      "seccion": "tercera",
+      "subseccion_bora": "SERVICIOS - SERVICIOS DIVERSOS",
+      "organismo_emisor": "ARMADA ARGENTINA",
+      "titulo": "Licitación Pública 0634/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422873/20261228",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "ARA"
+      ],
+      "motivo_match": [
+        "EMGA",
+        "armada argentina"
+      ],
+      "tipo_acto": "Licitación Pública",
+      "etapa": "Llamado",
+      "numero_norma": "Licitacion Publica 0634/2026",
+      "expediente": "EX-2026-120664423-APN-JMBA#ARA",
+      "ubicaciones_geo": [],
+      "resumen": "División Contrataciones del Cuartel General del EMGA — JEMI SERVICIO DE MANTENIMIENTO ANUAL DE ASCENSORES",
+      "fuente_resumen": "oficial"
+    },
+    {
+      "id": "tercera_2422874_20261228",
+      "seccion": "tercera",
+      "subseccion_bora": "SERVICIOS - SERVICIOS DIVERSOS",
+      "organismo_emisor": "EJÉRCITO ARGENTINO",
+      "titulo": "Licitación Pública 0948/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422874/20261228",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "EA"
+      ],
+      "motivo_match": [
+        "#EA",
+        "ejercito argentino"
+      ],
+      "tipo_acto": "Licitación Pública",
+      "etapa": "Llamado",
+      "numero_norma": "Licitacion Publica 0948/2026",
+      "expediente": "EX-2026-115802391-APN-CBMXII#EA",
+      "ubicaciones_geo": [],
+      "resumen": "Comando de Brigada de Monte XII — ADQUIRIR UN SERVICIO DE INSPECCIÓN Y MANTENIMIENTO DE ASCENSORES PARA AL CDO BR MTE XII.-",
+      "fuente_resumen": "oficial"
+    }
+  ]
+}
