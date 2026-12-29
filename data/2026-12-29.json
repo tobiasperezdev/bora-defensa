@@ -1,0 +1,106 @@
+{
+  "fecha": "2026-12-29",
+  "actualizado_en": "2026-12-29T08:22:56-03:00",
+  "total_escaneados": 91,
+  "avisos": [
+    {
+      "id": "tercera_2422942_20261229",
+      "seccion": "tercera",
+      "subseccion_bora": "SUMINISTROS - EFECTOS VARIOS",
+      "organismo_emisor": "FUERZA AÉREA ARGENTINA",
+      "titulo": "Licitación Pública 0208/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422942/20261229",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "FAA"
+      ],
+      "motivo_match": [
+        "#FAA",
+        "fuerza aerea argentina"
+      ],
+      "tipo_acto": "Licitación Pública",
+      "etapa": "Llamado",
+      "numero_norma": "Licitacion Publica 0208/2026",
+      "expediente": "EX-2026-119561031-APN-DGS#FAA",
+      "ubicaciones_geo": [],
+      "resumen": "UOC DPTO CDR — ADQUISICIÓN DE REACTIVOS PARA ENDOCRINOLOGÍA Y PROTEINOGRAMA CON EQUIPOS EN COMODATO PARA EL H.A.C.",
+      "fuente_resumen": "oficial"
+    },
+    {
+      "id": "tercera_2422946_20261229",
+      "seccion": "tercera",
+      "subseccion_bora": "SUMINISTROS - EFECTOS VARIOS",
+      "organismo_emisor": "MINISTERIO DE DEFENSA",
+      "titulo": "Licitación Pública 81/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422946/20261229",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "MinDef"
+      ],
+      "motivo_match": [
+        "ministerio de defensa"
+      ],
+      "tipo_acto": "Licitación Pública",
+      "etapa": "Prórroga / Circular",
+      "numero_norma": "Licitacion Publica 81/2026",
+      "expediente": "EX-2026-114681020-APN-DGAD#MD",
+      "ubicaciones_geo": [],
+      "resumen": "Dirección General de Administración - SSSLD — ADQUISICIÓN DE REPUESTOS DE VEHÍCULOS PARA NIEVE - SOSTÉN LOGÍSTICO ANTÁRTICO Texto de la Circular: Se emite la presente circular a fin de atender las",
+      "fuente_resumen": "oficial"
+    },
+    {
+      "id": "tercera_2422958_20261229",
+      "seccion": "tercera",
+      "subseccion_bora": "SERVICIOS - SERVICIOS DIVERSOS",
+      "organismo_emisor": "ARMADA ARGENTINA",
+      "titulo": "Licitación Pública 0634/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422958/20261229",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "ARA"
+      ],
+      "motivo_match": [
+        "EMGA",
+        "armada argentina"
+      ],
+      "tipo_acto": "Licitación Pública",
+      "etapa": "Llamado",
+      "numero_norma": "Licitacion Publica 0634/2026",
+      "expediente": "EX-2026-120664423-APN-JMBA#ARA",
+      "ubicaciones_geo": [],
+      "resumen": "División Contrataciones del Cuartel General del EMGA — JEMI SERVICIO DE MANTENIMIENTO ANUAL DE ASCENSORES",
+      "fuente_resumen": "oficial"
+    },
+    {
+      "id": "tercera_2422978_20261229",
+      "seccion": "tercera",
+      "subseccion_bora": "DICTAMEN DE EVALUACION - DICTAMEN DE EVALUACION",
+      "organismo_emisor": "EJÉRCITO ARGENTINO",
+      "titulo": "Licitación Pública 0832/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422978/20261229",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "EA"
+      ],
+      "motivo_match": [
+        "#EA",
+        "ejercito argentino"
+      ],
+      "tipo_acto": "Licitación Pública",
+      "etapa": "Dictamen de Evaluación",
+      "numero_norma": "Licitacion Publica 0832/2026",
+      "expediente": "EX-2026-106105246-APN-DET#EA",
+      "ubicaciones_geo": [],
+      "resumen": "Comando de la 3ra División de Ejército — ADQUISICION DE VIVERES FRESCOS - PERIODO FEB-MAR-ABR-MAY 2027 - BATALLON DE COMUNICACIONES 181 Texto del Dictamen de Evaluación: Según el proceso 84/5-0832-LPU26, ADQUISICIÓN DE VÍVERES SECOS PARA LA GEBB - 1ER PERIODO 2027, y de acuerdo…",
+      "fuente_resumen": "oficial"
+    }
+  ]
+}

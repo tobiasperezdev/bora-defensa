@@ -1,45 +1,64 @@
 {
-  "fecha": "2026-12-28",
-  "actualizado_en": "2026-12-28T21:44:22-03:00",
-  "total_escaneados": 66,
+  "fecha": "2026-12-29",
+  "actualizado_en": "2026-12-29T08:22:56-03:00",
+  "total_escaneados": 91,
   "avisos": [
     {
-      "id": "primera_352382_20261228",
-      "seccion": "primera",
-      "subseccion_bora": "RESOLUCIONES",
-      "organismo_emisor": "MINISTERIO DE DEFENSA",
-      "titulo": "Resolución 960/2026 — RESOL-2026-960-APN-MD",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352382/20261228",
+      "id": "tercera_2422942_20261229",
+      "seccion": "tercera",
+      "subseccion_bora": "SUMINISTROS - EFECTOS VARIOS",
+      "organismo_emisor": "FUERZA AÉREA ARGENTINA",
+      "titulo": "Licitación Pública 0208/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422942/20261229",
       "url_anexo_pdf": null,
       "dominio": "defensa",
       "vinculo": "directo",
       "etiquetas": [
-        "ARA",
-        "EA",
-        "FAA",
-        "MinDef"
+        "FAA"
       ],
       "motivo_match": [
-        "armada argentina",
-        "ejercito argentino",
-        "fuerza aerea argentina",
-        "ministerio de defensa"
+        "#FAA",
+        "fuerza aerea argentina"
       ],
-      "tipo_acto": "Resolución / Disposición",
-      "etapa": null,
-      "numero_norma": "Resolucion 960/2026",
-      "expediente": "EX-2026-102954949-APN-SECEYAM#MD",
+      "tipo_acto": "Licitación Pública",
+      "etapa": "Llamado",
+      "numero_norma": "Licitacion Publica 0208/2026",
+      "expediente": "EX-2026-119561031-APN-DGS#FAA",
       "ubicaciones_geo": [],
-      "resumen": "ARTÍCULO 1°.- Determínanse los requisitos funcionales, técnicos y operacionales, las organizaciones, funciones y perfiles de personal del EJÉRCITO ARGENTINO para la percepción del “Suplemento por Alta Especialización Operacional” y del “Suplemento por Operación y Sostenimiento…",
+      "resumen": "UOC DPTO CDR — ADQUISICIÓN DE REACTIVOS PARA ENDOCRINOLOGÍA Y PROTEINOGRAMA CON EQUIPOS EN COMODATO PARA EL H.A.C.",
       "fuente_resumen": "oficial"
     },
     {
-      "id": "tercera_2422873_20261228",
+      "id": "tercera_2422946_20261229",
+      "seccion": "tercera",
+      "subseccion_bora": "SUMINISTROS - EFECTOS VARIOS",
+      "organismo_emisor": "MINISTERIO DE DEFENSA",
+      "titulo": "Licitación Pública 81/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422946/20261229",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "MinDef"
+      ],
+      "motivo_match": [
+        "ministerio de defensa"
+      ],
+      "tipo_acto": "Licitación Pública",
+      "etapa": "Prórroga / Circular",
+      "numero_norma": "Licitacion Publica 81/2026",
+      "expediente": "EX-2026-114681020-APN-DGAD#MD",
+      "ubicaciones_geo": [],
+      "resumen": "Dirección General de Administración - SSSLD — ADQUISICIÓN DE REPUESTOS DE VEHÍCULOS PARA NIEVE - SOSTÉN LOGÍSTICO ANTÁRTICO Texto de la Circular: Se emite la presente circular a fin de atender las",
+      "fuente_resumen": "oficial"
+    },
+    {
+      "id": "tercera_2422958_20261229",
       "seccion": "tercera",
       "subseccion_bora": "SERVICIOS - SERVICIOS DIVERSOS",
       "organismo_emisor": "ARMADA ARGENTINA",
       "titulo": "Licitación Pública 0634/2026",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422873/20261228",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422958/20261229",
       "url_anexo_pdf": null,
       "dominio": "defensa",
       "vinculo": "directo",
@@ -59,12 +78,12 @@
       "fuente_resumen": "oficial"
     },
     {
-      "id": "tercera_2422874_20261228",
+      "id": "tercera_2422978_20261229",
       "seccion": "tercera",
-      "subseccion_bora": "SERVICIOS - SERVICIOS DIVERSOS",
+      "subseccion_bora": "DICTAMEN DE EVALUACION - DICTAMEN DE EVALUACION",
       "organismo_emisor": "EJÉRCITO ARGENTINO",
-      "titulo": "Licitación Pública 0948/2026",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422874/20261228",
+      "titulo": "Licitación Pública 0832/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422978/20261229",
       "url_anexo_pdf": null,
       "dominio": "defensa",
       "vinculo": "directo",
@@ -76,11 +95,11 @@
         "ejercito argentino"
       ],
       "tipo_acto": "Licitación Pública",
-      "etapa": "Llamado",
-      "numero_norma": "Licitacion Publica 0948/2026",
-      "expediente": "EX-2026-115802391-APN-CBMXII#EA",
+      "etapa": "Dictamen de Evaluación",
+      "numero_norma": "Licitacion Publica 0832/2026",
+      "expediente": "EX-2026-106105246-APN-DET#EA",
       "ubicaciones_geo": [],
-      "resumen": "Comando de Brigada de Monte XII — ADQUIRIR UN SERVICIO DE INSPECCIÓN Y MANTENIMIENTO DE ASCENSORES PARA AL CDO BR MTE XII.-",
+      "resumen": "Comando de la 3ra División de Ejército — ADQUISICION DE VIVERES FRESCOS - PERIODO FEB-MAR-ABR-MAY 2027 - BATALLON DE COMUNICACIONES 181 Texto del Dictamen de Evaluación: Según el proceso 84/5-0832-LPU26, ADQUISICIÓN DE VÍVERES SECOS PARA LA GEBB - 1ER PERIODO 2027, y de acuerdo…",
       "fuente_resumen": "oficial"
     }
   ]
