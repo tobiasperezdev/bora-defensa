@@ -1,15 +1,104 @@
 {
-  "fecha": "2026-12-29",
-  "actualizado_en": "2026-12-29T19:20:17-03:00",
-  "total_escaneados": 91,
+  "fecha": "2026-12-30",
+  "actualizado_en": "2026-12-30T07:58:47-03:00",
+  "total_escaneados": 87,
   "avisos": [
     {
-      "id": "tercera_2422942_20261229",
+      "id": "primera_352497_20261230",
+      "seccion": "primera",
+      "subseccion_bora": "DECISIONES ADMINISTRATIVAS",
+      "organismo_emisor": "MINISTERIO DE DEFENSA",
+      "titulo": "Decisión Administrativa 35/2026 — DA-2026-35-APN-JGM - Trasládase agente.",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352497/20261230",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "ARA",
+        "FAA",
+        "IOSFA",
+        "MinDef"
+      ],
+      "motivo_match": [
+        "#ARA",
+        "estado mayor general de la armada",
+        "estado mayor general de la fuerza aerea",
+        "instituto de obra social de las fuerzas armadas",
+        "ministerio de defensa"
+      ],
+      "tipo_acto": "Decisión Administrativa",
+      "etapa": null,
+      "numero_norma": "Decision Administrativa 35/2026",
+      "expediente": "EX-2024-64138443-APN-DIAP#ARA",
+      "ubicaciones_geo": [],
+      "resumen": "ARTÍCULO 1°.- Exceptúase al ESTADO MAYOR GENERAL DE LA FUERZA AÉREA ARGENTINA, organismo desconcentrado dependiente del MINISTERIO DE DEFENSA, de lo dispuesto por el artículo 7° de la Ley N° 27.798, respecto de UN (1) cargo vacante del Agrupamiento Profesional - Nivel III -…",
+      "fuente_resumen": "oficial"
+    },
+    {
+      "id": "primera_352498_20261230",
+      "seccion": "primera",
+      "subseccion_bora": "DECISIONES ADMINISTRATIVAS",
+      "organismo_emisor": "MINISTERIO DE DEFENSA",
+      "titulo": "Decisión Administrativa 33/2026 — DA-2026-33-APN-JGM - Transfiérese agente.",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352498/20261230",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "EA",
+        "IOSFA",
+        "MinDef"
+      ],
+      "motivo_match": [
+        "EX-2025-35688753-APN-DPCYDC#MD",
+        "estado mayor general del ejercito",
+        "instituto de obra social de las fuerzas armadas",
+        "ministerio de defensa"
+      ],
+      "tipo_acto": "Decisión Administrativa",
+      "etapa": null,
+      "numero_norma": "Decision Administrativa 33/2026",
+      "expediente": "EX-2025-35688753-APN-DPCYDC#MD",
+      "ubicaciones_geo": [],
+      "resumen": "ARTÍCULO 1°.- Transfiérese, a partir del dictado de la presente medida, de la planta permanente del ESTADO MAYOR GENERAL DEL EJÉRCITO dependiente del MINISTERIO DE DEFENSA a la agente María Lorena DI PASQUALE (D.N.I. N° 22.341.863), quien revista en UN (1) cargo Nivel III, Grado…",
+      "fuente_resumen": "oficial"
+    },
+    {
+      "id": "primera_352499_20261230",
+      "seccion": "primera",
+      "subseccion_bora": "DECISIONES ADMINISTRATIVAS",
+      "organismo_emisor": "MINISTERIO DE DEFENSA",
+      "titulo": "Decisión Administrativa 34/2026 — DA-2026-34-APN-JGM - Transfiérese agente.",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352499/20261230",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "EA",
+        "IOSFA",
+        "MinDef"
+      ],
+      "motivo_match": [
+        "EX-2026-39027129-APN-DPCYDC#MD",
+        "estado mayor general del ejercito",
+        "instituto de obra social de las fuerzas armadas",
+        "ministerio de defensa"
+      ],
+      "tipo_acto": "Decisión Administrativa",
+      "etapa": null,
+      "numero_norma": "Decision Administrativa 34/2026",
+      "expediente": "EX-2026-39027129-APN-DPCYDC#MD",
+      "ubicaciones_geo": [],
+      "resumen": "ARTÍCULO 1°.- Transfiérese, a partir del dictado de la presente medida, de la planta permanente del ESTADO MAYOR GENERAL DEL EJÉRCITO dependiente del MINISTERIO DE DEFENSA a la agente Romina Paula CASTELLI (D.N.I. N° 25.865.888), quien revista en UN (1) cargo Nivel III, Grado…",
+      "fuente_resumen": "oficial"
+    },
+    {
+      "id": "tercera_2423015_20261230",
       "seccion": "tercera",
       "subseccion_bora": "SUMINISTROS - EFECTOS VARIOS",
       "organismo_emisor": "FUERZA AÉREA ARGENTINA",
       "titulo": "Licitación Pública 0208/2026",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422942/20261229",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2423015/20261230",
       "url_anexo_pdf": null,
       "dominio": "defensa",
       "vinculo": "directo",
@@ -29,61 +118,114 @@
       "fuente_resumen": "oficial"
     },
     {
-      "id": "tercera_2422946_20261229",
+      "id": "tercera_2423016_20261230",
       "seccion": "tercera",
       "subseccion_bora": "SUMINISTROS - EFECTOS VARIOS",
-      "organismo_emisor": "MINISTERIO DE DEFENSA",
-      "titulo": "Licitación Pública 81/2026",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422946/20261229",
+      "organismo_emisor": "EJÉRCITO ARGENTINO",
+      "titulo": "Licitación Pública 0949/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2423016/20261230",
       "url_anexo_pdf": null,
       "dominio": "defensa",
       "vinculo": "directo",
       "etiquetas": [
-        "MinDef"
+        "EA"
       ],
       "motivo_match": [
-        "ministerio de defensa"
-      ],
-      "tipo_acto": "Licitación Pública",
-      "etapa": "Prórroga / Circular",
-      "numero_norma": "Licitacion Publica 81/2026",
-      "expediente": "EX-2026-114681020-APN-DGAD#MD",
-      "ubicaciones_geo": [],
-      "resumen": "Dirección General de Administración - SSSLD — ADQUISICIÓN DE REPUESTOS DE VEHÍCULOS PARA NIEVE - SOSTÉN LOGÍSTICO ANTÁRTICO Texto de la Circular: Se emite la presente circular a fin de atender las",
-      "fuente_resumen": "oficial"
-    },
-    {
-      "id": "tercera_2422958_20261229",
-      "seccion": "tercera",
-      "subseccion_bora": "SERVICIOS - SERVICIOS DIVERSOS",
-      "organismo_emisor": "ARMADA ARGENTINA",
-      "titulo": "Licitación Pública 0634/2026",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422958/20261229",
-      "url_anexo_pdf": null,
-      "dominio": "defensa",
-      "vinculo": "directo",
-      "etiquetas": [
-        "ARA"
-      ],
-      "motivo_match": [
-        "EMGA",
-        "armada argentina"
+        "#EA",
+        "ejercito argentino"
       ],
       "tipo_acto": "Licitación Pública",
       "etapa": "Llamado",
-      "numero_norma": "Licitacion Publica 0634/2026",
-      "expediente": "EX-2026-120664423-APN-JMBA#ARA",
+      "numero_norma": "Licitacion Publica 0949/2026",
+      "expediente": "EX-2026-116299004-APN-HMC#EA",
       "ubicaciones_geo": [],
-      "resumen": "División Contrataciones del Cuartel General del EMGA — JEMI SERVICIO DE MANTENIMIENTO ANUAL DE ASCENSORES",
+      "resumen": "Hospital Militar Central 601 — ADQUISICIÓN DE VIVERES COMESTIBLES PARA EL H GRAL 601 - HMC",
       "fuente_resumen": "oficial"
     },
     {
-      "id": "tercera_2422978_20261229",
+      "id": "tercera_2423017_20261230",
+      "seccion": "tercera",
+      "subseccion_bora": "SUMINISTROS - EFECTOS VARIOS",
+      "organismo_emisor": "EJÉRCITO ARGENTINO",
+      "titulo": "Licitación Pública 0956/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2423017/20261230",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "EA"
+      ],
+      "motivo_match": [
+        "#EA",
+        "ejercito argentino"
+      ],
+      "tipo_acto": "Licitación Pública",
+      "etapa": "Llamado",
+      "numero_norma": "Licitacion Publica 0956/2026",
+      "expediente": "EX-2026-117055396-APN-HMC#EA",
+      "ubicaciones_geo": [],
+      "resumen": "Hospital Militar Central 601 — ADQUISICIÓN DE ARTÍCULOS DESCARTABLES PARA LA DISTRIBUCIÓN DE RACIONAMIENTO DEL H GRL 601 - HMC.",
+      "fuente_resumen": "oficial"
+    },
+    {
+      "id": "tercera_2423027_20261230",
+      "seccion": "tercera",
+      "subseccion_bora": "SUMINISTROS - PRODUCTOS ALIMENTICIOS",
+      "organismo_emisor": "FUERZA AÉREA ARGENTINA",
+      "titulo": "Licitación Pública 0197/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2423027/20261230",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "FAA"
+      ],
+      "motivo_match": [
+        "#FAA",
+        "fuerza aerea argentina"
+      ],
+      "tipo_acto": "Licitación Pública",
+      "etapa": "Llamado",
+      "numero_norma": "Licitacion Publica 0197/2026",
+      "expediente": "EX-2026-115592079-APN-DCON#FAA",
+      "ubicaciones_geo": [
+        "Córdoba"
+      ],
+      "resumen": "Adquisición de Víveres (Bebidas) para la ESCUELA DE AVIACION MILITAR",
+      "fuente_resumen": "oficial"
+    },
+    {
+      "id": "tercera_2423032_20261230",
+      "seccion": "tercera",
+      "subseccion_bora": "SERVICIOS - SERVICIOS DIVERSOS",
+      "organismo_emisor": "EJÉRCITO ARGENTINO",
+      "titulo": "Licitación Pública 0962/2026",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2423032/20261230",
+      "url_anexo_pdf": null,
+      "dominio": "defensa",
+      "vinculo": "directo",
+      "etiquetas": [
+        "EA"
+      ],
+      "motivo_match": [
+        "#EA",
+        "ejercito argentino"
+      ],
+      "tipo_acto": "Licitación Pública",
+      "etapa": "Llamado",
+      "numero_norma": "Licitacion Publica 0962/2026",
+      "expediente": "EX-2026-117746635-APN-HMC#EA",
+      "ubicaciones_geo": [],
+      "resumen": "Hospital Militar Central 601 — CONTRATACION DEL SERVICIO DE DISTRIBUCION TERMICA Y RETORNO DE CONDENSADO PARA EL HOSPITAL GENERAL 601 - HOSPITAL MILITAR CENTRAL",
+      "fuente_resumen": "oficial"
+    },
+    {
+      "id": "tercera_2423048_20261230",
       "seccion": "tercera",
       "subseccion_bora": "DICTAMEN DE EVALUACION - DICTAMEN DE EVALUACION",
       "organismo_emisor": "EJÉRCITO ARGENTINO",
       "titulo": "Licitación Pública 0832/2026",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422978/20261229",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2423048/20261230",
       "url_anexo_pdf": null,
       "dominio": "defensa",
       "vinculo": "directo",
