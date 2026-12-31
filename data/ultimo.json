@@ -1,129 +1,42 @@
 {
-  "fecha": "2026-12-30",
-  "actualizado_en": "2026-12-30T19:58:08-03:00",
-  "total_escaneados": 87,
+  "fecha": "2026-12-31",
+  "actualizado_en": "2026-12-31T08:19:49-03:00",
+  "total_escaneados": 59,
   "avisos": [
     {
-      "id": "primera_352497_20261230",
+      "id": "primera_352567_20261231",
       "seccion": "primera",
       "subseccion_bora": "DECISIONES ADMINISTRATIVAS",
-      "organismo_emisor": "MINISTERIO DE DEFENSA",
-      "titulo": "Decisión Administrativa 35/2026 — DA-2026-35-APN-JGM - Trasládase agente.",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352497/20261230",
+      "organismo_emisor": "SERVICIO METEOROLÓGICO NACIONAL",
+      "titulo": "Decisión Administrativa 36/2026 — DA-2026-36-APN-JGM - Transfiérese agente.",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352567/20261231",
       "url_anexo_pdf": null,
       "dominio": "defensa",
       "vinculo": "directo",
       "etiquetas": [
-        "ARA",
-        "FAA",
-        "IOSFA",
-        "MinDef"
+        "MinDef",
+        "SMN"
       ],
       "motivo_match": [
-        "#ARA",
-        "estado mayor general de la armada",
-        "estado mayor general de la fuerza aerea",
-        "instituto de obra social de las fuerzas armadas",
-        "ministerio de defensa"
+        "#SMN",
+        "secretaria de investigacion, politica industrial y produccion para la defensa del ministerio de defensa. que dicha transferencia obedece a que la referida agente posee un perfil que responde a las necesidades propias de los objetivos asignados al organismo de destino. que la presente medida no implica menoscabo moral ni economico para la agente mencionada, quien ha prestado conformidad al respecto. que han tomado intervencion los servicios juridicos permanentes de las jurisdicciones y de los organismos involucrados. que la presente medida se dicta en ejercicio de las atribuciones conferidas por los articulos 100, inciso 1 de la constitucion nacional y 15, inciso b) apartado iv del anexo i al decreto n° 1421/02 y sus modificatorios. por ello, el jefe de gabinete de ministros decide: articulo 1°.- transfierese, a partir del dictado de la presente medida, de la planta permanente del ministerio de desregulacion y transformacion del estado a la agente graciela maria silva (d.n.i. n° 16.275.123), quien revista en un (1) cargo nivel a, grado 17, agrupamiento profesional, tramo avanzado del convenio colectivo de trabajo sectorial del personal del sistema nacional de empleo publico (sinep), homologado por el decreto n° 2098/08, a la planta permanente del servicio meteorologico nacional, organismo descentralizado actuante en la orbita de la secretaria de investigacion, politica industrial y produccion para la defensa del ministerio de defensa, con su respectivo cargo y nivel escalafonario. articulo 2o.- la agente transferida por el articulo 1° de la presente decision administrativa mantendra su actual nivel, grado, agrupamiento y tramo de revista alcanzados en su carrera administrativa. articulo 3°.- establecese que hasta tanto se efectuen las adecuaciones presupuestarias correspondientes, la atencion de la erogacion emergente de la transferencia dispuesta por el articulo 1° de la presente medida se efectuara con cargo a los creditos presupuestarios de la jurisdiccion de origen. articulo 4°.- comuniquese, publiquese, dese a la direccion nacional del registro oficial y archivese. diego cesar santilli - federico adolfo sturzenegger - tg carlos alberto presti e. 31/12/2026 n° 99049/26 v. 31/12/2026 ciudad de buenos aires, 30/12/2026 visto el expediente n° ex-2025-103004037-apn-drrhh#smn, la ley n° 25.164 y los decretos nros. 1421 del 8 de agosto de 2002 y sus modificatorios y 2098 del 3 de diciembre de 2008, sus modificatorios y complementarios, y que por el expediente citado en el visto tramita la transferencia de la agente graciela maria silva, quien revista en un (1) cargo nivel a – grado 17, agrupamiento profesional, tramo avanzado del convenio colectivo de trabajo sectorial del personal del sistema nacional de empleo publico (sinep), homologado por el decreto n° 2098/08, de la planta permanente del ministerio de desregulacion y transformacion del estado a la planta permanente del servicio meteorologico nacional, organismo descentralizado actuante en la orbita de la secretaria de investigacion, politica industrial y produccion para la defensa del ministerio de defensa. que dicha transferencia obedece a que la referida agente posee un perfil que responde a las necesidades propias de los objetivos asignados al organismo de destino. que la presente medida no implica menoscabo moral ni economico para la agente mencionada, quien ha prestado conformidad al respecto. que han tomado intervencion los servicios juridicos permanentes de las jurisdicciones y de los organismos involucrados. que la presente medida se dicta en ejercicio de las atribuciones conferidas por los articulos 100, inciso 1 de la constitucion nacional y 15, inciso b) apartado iv del anexo i al decreto n° 1421/02 y sus modificatorios. el jefe de gabinete de ministros articulo 1°.- transfierese, a partir del dictado de la presente medida, de la planta permanente del ministerio de desregulacion y transformacion del estado a la agente graciela maria silva (d.n.i. n° 16.275.123), quien revista en un (1) cargo nivel a, grado 17, agrupamiento profesional, tramo avanzado del convenio colectivo de trabajo sectorial del personal del sistema nacional de empleo publico (sinep), homologado por el decreto n° 2098/08, a la planta permanente del servicio meteorologico nacional, organismo descentralizado actuante en la orbita de la secretaria de investigacion, politica industrial y produccion para la defensa del ministerio de defensa",
+        "servicio meteorologico nacional"
       ],
       "tipo_acto": "Decisión Administrativa",
       "etapa": null,
-      "numero_norma": "Decision Administrativa 35/2026",
-      "expediente": "EX-2024-64138443-APN-DIAP#ARA",
+      "numero_norma": "Decision Administrativa 36/2026",
+      "expediente": "EX-2025-103004037-APN-DRRHH#SMN",
       "ubicaciones_geo": [],
-      "resumen": "ARTÍCULO 1°.- Exceptúase al ESTADO MAYOR GENERAL DE LA FUERZA AÉREA ARGENTINA, organismo desconcentrado dependiente del MINISTERIO DE DEFENSA, de lo dispuesto por el artículo 7° de la Ley N° 27.798, respecto de UN (1) cargo vacante del Agrupamiento Profesional - Nivel III -…",
+      "resumen": "ARTÍCULO 1°.- Transfiérese, a partir del dictado de la presente medida, de la planta permanente del MINISTERIO DE DESREGULACIÓN Y TRANSFORMACIÓN DEL ESTADO a la agente Graciela María SILVA (D.N.I. N° 16.275.123), quien revista en UN (1) cargo Nivel A, Grado 17, Agrupamiento…",
       "fuente_resumen": "oficial"
     },
     {
-      "id": "primera_352498_20261230",
-      "seccion": "primera",
-      "subseccion_bora": "DECISIONES ADMINISTRATIVAS",
-      "organismo_emisor": "MINISTERIO DE DEFENSA",
-      "titulo": "Decisión Administrativa 33/2026 — DA-2026-33-APN-JGM - Transfiérese agente.",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352498/20261230",
-      "url_anexo_pdf": null,
-      "dominio": "defensa",
-      "vinculo": "directo",
-      "etiquetas": [
-        "EA",
-        "IOSFA",
-        "MinDef"
-      ],
-      "motivo_match": [
-        "EX-2025-35688753-APN-DPCYDC#MD",
-        "estado mayor general del ejercito",
-        "instituto de obra social de las fuerzas armadas",
-        "ministerio de defensa"
-      ],
-      "tipo_acto": "Decisión Administrativa",
-      "etapa": null,
-      "numero_norma": "Decision Administrativa 33/2026",
-      "expediente": "EX-2025-35688753-APN-DPCYDC#MD",
-      "ubicaciones_geo": [],
-      "resumen": "ARTÍCULO 1°.- Transfiérese, a partir del dictado de la presente medida, de la planta permanente del ESTADO MAYOR GENERAL DEL EJÉRCITO dependiente del MINISTERIO DE DEFENSA a la agente María Lorena DI PASQUALE (D.N.I. N° 22.341.863), quien revista en UN (1) cargo Nivel III, Grado…",
-      "fuente_resumen": "oficial"
-    },
-    {
-      "id": "primera_352499_20261230",
-      "seccion": "primera",
-      "subseccion_bora": "DECISIONES ADMINISTRATIVAS",
-      "organismo_emisor": "MINISTERIO DE DEFENSA",
-      "titulo": "Decisión Administrativa 34/2026 — DA-2026-34-APN-JGM - Transfiérese agente.",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352499/20261230",
-      "url_anexo_pdf": null,
-      "dominio": "defensa",
-      "vinculo": "directo",
-      "etiquetas": [
-        "EA",
-        "IOSFA",
-        "MinDef"
-      ],
-      "motivo_match": [
-        "EX-2026-39027129-APN-DPCYDC#MD",
-        "estado mayor general del ejercito",
-        "instituto de obra social de las fuerzas armadas",
-        "ministerio de defensa"
-      ],
-      "tipo_acto": "Decisión Administrativa",
-      "etapa": null,
-      "numero_norma": "Decision Administrativa 34/2026",
-      "expediente": "EX-2026-39027129-APN-DPCYDC#MD",
-      "ubicaciones_geo": [],
-      "resumen": "ARTÍCULO 1°.- Transfiérese, a partir del dictado de la presente medida, de la planta permanente del ESTADO MAYOR GENERAL DEL EJÉRCITO dependiente del MINISTERIO DE DEFENSA a la agente Romina Paula CASTELLI (D.N.I. N° 25.865.888), quien revista en UN (1) cargo Nivel III, Grado…",
-      "fuente_resumen": "oficial"
-    },
-    {
-      "id": "tercera_2423015_20261230",
-      "seccion": "tercera",
-      "subseccion_bora": "SUMINISTROS - EFECTOS VARIOS",
-      "organismo_emisor": "FUERZA AÉREA ARGENTINA",
-      "titulo": "Licitación Pública 0208/2026",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2423015/20261230",
-      "url_anexo_pdf": null,
-      "dominio": "defensa",
-      "vinculo": "directo",
-      "etiquetas": [
-        "FAA"
-      ],
-      "motivo_match": [
-        "#FAA",
-        "fuerza aerea argentina"
-      ],
-      "tipo_acto": "Licitación Pública",
-      "etapa": "Llamado",
-      "numero_norma": "Licitacion Publica 0208/2026",
-      "expediente": "EX-2026-119561031-APN-DGS#FAA",
-      "ubicaciones_geo": [],
-      "resumen": "UOC DPTO CDR — ADQUISICIÓN DE REACTIVOS PARA ENDOCRINOLOGÍA Y PROTEINOGRAMA CON EQUIPOS EN COMODATO PARA EL H.A.C.",
-      "fuente_resumen": "oficial"
-    },
-    {
-      "id": "tercera_2423016_20261230",
+      "id": "tercera_2423072_20261231",
       "seccion": "tercera",
       "subseccion_bora": "SUMINISTROS - EFECTOS VARIOS",
       "organismo_emisor": "EJÉRCITO ARGENTINO",
       "titulo": "Licitación Pública 0949/2026",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2423016/20261230",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2423072/20261231",
       "url_anexo_pdf": null,
       "dominio": "defensa",
       "vinculo": "directo",
@@ -143,12 +56,12 @@
       "fuente_resumen": "oficial"
     },
     {
-      "id": "tercera_2423017_20261230",
+      "id": "tercera_2423073_20261231",
       "seccion": "tercera",
       "subseccion_bora": "SUMINISTROS - EFECTOS VARIOS",
       "organismo_emisor": "EJÉRCITO ARGENTINO",
       "titulo": "Licitación Pública 0956/2026",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2423017/20261230",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2423073/20261231",
       "url_anexo_pdf": null,
       "dominio": "defensa",
       "vinculo": "directo",
@@ -168,12 +81,12 @@
       "fuente_resumen": "oficial"
     },
     {
-      "id": "tercera_2423027_20261230",
+      "id": "tercera_2423077_20261231",
       "seccion": "tercera",
       "subseccion_bora": "SUMINISTROS - PRODUCTOS ALIMENTICIOS",
       "organismo_emisor": "FUERZA AÉREA ARGENTINA",
       "titulo": "Licitación Pública 0197/2026",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2423027/20261230",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2423077/20261231",
       "url_anexo_pdf": null,
       "dominio": "defensa",
       "vinculo": "directo",
@@ -195,12 +108,12 @@
       "fuente_resumen": "oficial"
     },
     {
-      "id": "tercera_2423032_20261230",
+      "id": "tercera_2423080_20261231",
       "seccion": "tercera",
       "subseccion_bora": "SERVICIOS - SERVICIOS DIVERSOS",
       "organismo_emisor": "EJÉRCITO ARGENTINO",
       "titulo": "Licitación Pública 0962/2026",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2423032/20261230",
+      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2423080/20261231",
       "url_anexo_pdf": null,
       "dominio": "defensa",
       "vinculo": "directo",
@@ -217,31 +130,6 @@
       "expediente": "EX-2026-117746635-APN-HMC#EA",
       "ubicaciones_geo": [],
       "resumen": "Hospital Militar Central 601 — CONTRATACION DEL SERVICIO DE DISTRIBUCION TERMICA Y RETORNO DE CONDENSADO PARA EL HOSPITAL GENERAL 601 - HOSPITAL MILITAR CENTRAL",
-      "fuente_resumen": "oficial"
-    },
-    {
-      "id": "tercera_2423048_20261230",
-      "seccion": "tercera",
-      "subseccion_bora": "DICTAMEN DE EVALUACION - DICTAMEN DE EVALUACION",
-      "organismo_emisor": "EJÉRCITO ARGENTINO",
-      "titulo": "Licitación Pública 0832/2026",
-      "url_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2423048/20261230",
-      "url_anexo_pdf": null,
-      "dominio": "defensa",
-      "vinculo": "directo",
-      "etiquetas": [
-        "EA"
-      ],
-      "motivo_match": [
-        "#EA",
-        "ejercito argentino"
-      ],
-      "tipo_acto": "Licitación Pública",
-      "etapa": "Dictamen de Evaluación",
-      "numero_norma": "Licitacion Publica 0832/2026",
-      "expediente": "EX-2026-106105246-APN-DET#EA",
-      "ubicaciones_geo": [],
-      "resumen": "Comando de la 3ra División de Ejército — ADQUISICION DE VIVERES FRESCOS - PERIODO FEB-MAR-ABR-MAY 2027 - BATALLON DE COMUNICACIONES 181 Texto del Dictamen de Evaluación: Según el proceso 84/5-0832-LPU26, ADQUISICIÓN DE VÍVERES SECOS PARA LA GEBB - 1ER PERIODO 2027, y de acuerdo…",
       "fuente_resumen": "oficial"
     }
   ]
